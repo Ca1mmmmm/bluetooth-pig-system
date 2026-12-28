@@ -1,0 +1,1853 @@
+Component: ARM Compiler 5.06 update 7 (build 960) Tool: armlink [4d3601]
+
+==============================================================================
+
+Section Cross References
+
+    serial.o(i.Serial_Init) refers to serial.o(i.nrf_gpio_cfg) for nrf_gpio_cfg
+    serial.o(i.Serial_Printf) refers to printfa.o(i.__0vsprintf) for vsprintf
+    serial.o(i.Serial_Printf) refers to serial.o(i.Serial_SendString) for Serial_SendString
+    serial.o(i.Serial_SendArray) refers to serial.o(i.Serial_SendByte) for Serial_SendByte
+    serial.o(i.Serial_SendNumber) refers to uidiv.o(.text) for __aeabi_uidivmod
+    serial.o(i.Serial_SendNumber) refers to serial.o(i.Serial_SendByte) for Serial_SendByte
+    serial.o(i.Serial_SendString) refers to serial.o(i.Serial_SendByte) for Serial_SendByte
+    ntc.o(i.NTC_CalculateTemperature) refers to fdiv.o(.text) for __aeabi_fdiv
+    ntc.o(i.NTC_CalculateTemperature) refers to logf.o(i.logf) for logf
+    ntc.o(i.NTC_CalculateTemperature) refers to f2d.o(.text) for __aeabi_f2d
+    ntc.o(i.NTC_CalculateTemperature) refers to dadd.o(.text) for __aeabi_dadd
+    ntc.o(i.NTC_CalculateTemperature) refers to ddiv.o(.text) for __aeabi_ddiv
+    ntc.o(i.NTC_CalculateTemperature) refers to d2f.o(.text) for __aeabi_d2f
+    ntc.o(i.NTC_Read) refers to nrf_delay.o(i.nrf_delay_ms) for nrf_delay_ms
+    ntc.o(i.NTC_Read) refers to uidiv.o(.text) for __aeabi_uidivmod
+    ntc.o(i.NTC_Read) refers to ffltui.o(.text) for __aeabi_ui2f
+    ntc.o(i.NTC_Read) refers to fdiv.o(.text) for __aeabi_fdiv
+    ntc.o(i.NTC_Read) refers to fadd.o(.text) for __aeabi_fsub
+    ntc.o(i.NTC_Read) refers to fmul.o(.text) for __aeabi_fmul
+    ntc.o(i.NTC_Read) refers to ntc.o(i.NTC_CalculateTemperature) for NTC_CalculateTemperature
+    mpu6050.o(i.MPU6050_Init) refers to twi_hw_master.o(i.twi_master_init) for twi_master_init
+    mpu6050.o(i.MPU6050_Init) refers to mpu6050.o(i.mpu6050_register_write) for mpu6050_register_write
+    mpu6050.o(i.MPU6050_Init) refers to nrf_delay.o(i.nrf_delay_ms) for nrf_delay_ms
+    mpu6050.o(i.MPU6050_Init) refers to mpu6050.o(i.mpu6050_register_read) for mpu6050_register_read
+    mpu6050.o(i.MPU6050_ProcessData) refers to fflti.o(.text) for __aeabi_i2f
+    mpu6050.o(i.MPU6050_ProcessData) refers to fdiv.o(.text) for __aeabi_fdiv
+    mpu6050.o(i.MPU6050_ProcessData) refers to fmul.o(.text) for __aeabi_fmul
+    mpu6050.o(i.MPU6050_ProcessData) refers to fadd.o(.text) for __aeabi_fadd
+    mpu6050.o(i.MPU6050_ProcessData) refers to f2d.o(.text) for __aeabi_f2d
+    mpu6050.o(i.MPU6050_ProcessData) refers to sqrt.o(i.sqrt) for sqrt
+    mpu6050.o(i.MPU6050_ProcessData) refers to d2f.o(.text) for __aeabi_d2f
+    mpu6050.o(i.MPU6050_ProcessData) refers to mpu6050.o(i.MPU6050_UpdateSlidingWindow) for MPU6050_UpdateSlidingWindow
+    mpu6050.o(i.MPU6050_ProcessData) refers to mpu6050.o(.data) for .data
+    mpu6050.o(i.MPU6050_Read) refers to mpu6050.o(i.mpu6050_register_read) for mpu6050_register_read
+    mpu6050.o(i.MPU6050_ReadConfig) refers to mpu6050.o(i.mpu6050_register_read) for mpu6050_register_read
+    mpu6050.o(i.MPU6050_ResetSlidingWindow) refers to mpu6050.o(.bss) for .bss
+    mpu6050.o(i.MPU6050_ResetSlidingWindow) refers to mpu6050.o(.data) for .data
+    mpu6050.o(i.MPU6050_UpdateSlidingWindow) refers to uidiv.o(.text) for __aeabi_uidivmod
+    mpu6050.o(i.MPU6050_UpdateSlidingWindow) refers to fadd.o(.text) for __aeabi_fadd
+    mpu6050.o(i.MPU6050_UpdateSlidingWindow) refers to fmul.o(.text) for __aeabi_fmul
+    mpu6050.o(i.MPU6050_UpdateSlidingWindow) refers to cfrcmple.o(.text) for __aeabi_cfrcmple
+    mpu6050.o(i.MPU6050_UpdateSlidingWindow) refers to ffltui.o(.text) for __aeabi_ui2f
+    mpu6050.o(i.MPU6050_UpdateSlidingWindow) refers to fdiv.o(.text) for __aeabi_fdiv
+    mpu6050.o(i.MPU6050_UpdateSlidingWindow) refers to f2d.o(.text) for __aeabi_f2d
+    mpu6050.o(i.MPU6050_UpdateSlidingWindow) refers to sqrt.o(i.sqrt) for sqrt
+    mpu6050.o(i.MPU6050_UpdateSlidingWindow) refers to d2f.o(.text) for __aeabi_d2f
+    mpu6050.o(i.MPU6050_UpdateSlidingWindow) refers to mpu6050.o(.data) for .data
+    mpu6050.o(i.MPU6050_UpdateSlidingWindow) refers to mpu6050.o(.bss) for .bss
+    mpu6050.o(i.mpu6050_register_read) refers to twi_hw_master.o(i.twi_master_transfer) for twi_master_transfer
+    mpu6050.o(i.mpu6050_register_write) refers to twi_hw_master.o(i.twi_master_transfer) for twi_master_transfer
+    hr_spo2_algorithm.o(i.add_hr_history) refers to uidiv.o(.text) for __aeabi_uidivmod
+    hr_spo2_algorithm.o(i.add_hr_history) refers to hr_spo2_algorithm.o(.data) for .data
+    hr_spo2_algorithm.o(i.add_spo2_history) refers to uidiv.o(.text) for __aeabi_uidivmod
+    hr_spo2_algorithm.o(i.add_spo2_history) refers to hr_spo2_algorithm.o(.data) for .data
+    hr_spo2_algorithm.o(i.add_spo2_history) refers to hr_spo2_algorithm.o(.bss) for .bss
+    hr_spo2_algorithm.o(i.detect_signal) refers to cfrcmple.o(.text) for __aeabi_cfrcmple
+    hr_spo2_algorithm.o(i.detect_signal) refers to cfcmple.o(.text) for __aeabi_cfcmple
+    hr_spo2_algorithm.o(i.detect_signal) refers to fadd.o(.text) for __aeabi_fsub
+    hr_spo2_algorithm.o(i.detect_signal) refers to fscalb.o(.text) for __ARM_scalbnf
+    hr_spo2_algorithm.o(i.hr_spo2_init) refers to memseta.o(.text) for __aeabi_memclr
+    hr_spo2_algorithm.o(i.hr_spo2_init) refers to hr_spo2_algorithm.o(.data) for .data
+    hr_spo2_algorithm.o(i.hr_spo2_init) refers to hr_spo2_algorithm.o(.bss) for .bss
+    hr_spo2_algorithm.o(i.hr_spo2_process) refers to uidiv.o(.text) for __aeabi_uidivmod
+    hr_spo2_algorithm.o(i.hr_spo2_process) refers to hr_spo2_algorithm.o(i.moving_avg) for moving_avg
+    hr_spo2_algorithm.o(i.hr_spo2_process) refers to hr_spo2_algorithm.o(i.detect_signal) for detect_signal
+    hr_spo2_algorithm.o(i.hr_spo2_process) refers to hr_spo2_algorithm.o(i.add_hr_history) for add_hr_history
+    hr_spo2_algorithm.o(i.hr_spo2_process) refers to cfrcmple.o(.text) for __aeabi_cfrcmple
+    hr_spo2_algorithm.o(i.hr_spo2_process) refers to cfcmple.o(.text) for __aeabi_cfcmple
+    hr_spo2_algorithm.o(i.hr_spo2_process) refers to ffltui.o(.text) for __aeabi_ui2f
+    hr_spo2_algorithm.o(i.hr_spo2_process) refers to fadd.o(.text) for __aeabi_fsub
+    hr_spo2_algorithm.o(i.hr_spo2_process) refers to fdiv.o(.text) for __aeabi_fdiv
+    hr_spo2_algorithm.o(i.hr_spo2_process) refers to hr_spo2_algorithm.o(i.add_spo2_history) for add_spo2_history
+    hr_spo2_algorithm.o(i.moving_avg) refers to ffltui.o(.text) for __aeabi_ui2f
+    hr_spo2_algorithm.o(i.moving_avg) refers to fdiv.o(.text) for __aeabi_fdiv
+    max30102.o(i.MAX30102_Check) refers to max30102.o(i.max30102_register_read) for max30102_register_read
+    max30102.o(i.MAX30102_ClearFIFO) refers to max30102.o(i.max30102_register_write) for max30102_register_write
+    max30102.o(i.MAX30102_Init) refers to max30102.o(i.max30102_register_write) for max30102_register_write
+    max30102.o(i.MAX30102_Init) refers to nrf_delay.o(i.nrf_delay_ms) for nrf_delay_ms
+    max30102.o(i.MAX30102_Init) refers to max30102.o(i.max30102_register_read) for max30102_register_read
+    max30102.o(i.MAX30102_IsFIFOReady) refers to max30102.o(i.max30102_register_read) for max30102_register_read
+    max30102.o(i.MAX30102_ReadFIFO) refers to twi_hw_master.o(i.twi_master_transfer) for twi_master_transfer
+    max30102.o(i.MAX30102_ReadReg) refers to max30102.o(i.max30102_register_read) for max30102_register_read
+    max30102.o(i.MAX30102_Reset) refers to max30102.o(i.max30102_register_write) for max30102_register_write
+    max30102.o(i.MAX30102_Reset) refers to nrf_delay.o(i.nrf_delay_ms) for nrf_delay_ms
+    max30102.o(i.MAX30102_StartSensor) refers to max30102.o(i.max30102_register_write) for max30102_register_write
+    max30102.o(i.MAX30102_StopSensor) refers to max30102.o(i.max30102_register_write) for max30102_register_write
+    max30102.o(i.max30102_register_read) refers to twi_hw_master.o(i.twi_master_transfer) for twi_master_transfer
+    max30102.o(i.max30102_register_write) refers to twi_hw_master.o(i.twi_master_transfer) for twi_master_transfer
+    main.o(i.advertising_start) refers to memseta.o(.text) for __aeabi_memclr4
+    main.o(i.advertising_start) refers to main.o(i.uart_send_str) for uart_send_str
+    main.o(i.advertising_start) refers to main.o(i.uart_send_hex) for uart_send_hex
+    main.o(i.app_error_handler) refers to main.o(i.uart_send_str) for uart_send_str
+    main.o(i.app_error_handler) refers to main.o(i.uart_send_hex) for uart_send_hex
+    main.o(i.assert_nrf_callback) refers to main.o(i.uart_send_str) for uart_send_str
+    main.o(i.ble_evt_dispatch) refers to ble_nus.o(i.ble_nus_on_ble_evt) for ble_nus_on_ble_evt
+    main.o(i.ble_evt_dispatch) refers to main.o(i.on_ble_evt) for on_ble_evt
+    main.o(i.ble_evt_dispatch) refers to main.o(.bss) for .bss
+    main.o(i.ble_send_str) refers to strlen.o(.text) for strlen
+    main.o(i.ble_send_str) refers to main.o(i.uart_send_str) for uart_send_str
+    main.o(i.ble_send_str) refers to main.o(i.uart_send_hex) for uart_send_hex
+    main.o(i.ble_send_str) refers to main.o(.data) for .data
+    main.o(i.ble_send_str) refers to main.o(.bss) for .bss
+    main.o(i.ble_stack_init) refers to softdevice_handler.o(i.softdevice_handler_init) for softdevice_handler_init
+    main.o(i.ble_stack_init) refers to main.o(i.app_error_handler) for app_error_handler
+    main.o(i.ble_stack_init) refers to main.o(i.uart_send_str) for uart_send_str
+    main.o(i.ble_stack_init) refers to main.o(i.uart_send_hex) for uart_send_hex
+    main.o(i.ble_stack_init) refers to softdevice_handler.o(i.softdevice_ble_evt_handler_set) for softdevice_ble_evt_handler_set
+    main.o(i.ble_stack_init) refers to main.o(.bss) for .bss
+    main.o(i.ble_stack_init) refers to main.o(i.ble_evt_dispatch) for ble_evt_dispatch
+    main.o(i.gap_params_init) refers to main.o(i.uart_send_str) for uart_send_str
+    main.o(i.gap_params_init) refers to main.o(i.uart_send_hex) for uart_send_hex
+    main.o(i.main) refers to main.o(i.uart_send_str) for uart_send_str
+    main.o(i.main) refers to app_timer.o(i.app_timer_init) for app_timer_init
+    main.o(i.main) refers to main.o(i.app_error_handler) for app_error_handler
+    main.o(i.main) refers to app_timer.o(i.app_timer_create) for app_timer_create
+    main.o(i.main) refers to main.o(i.uart_send_hex) for uart_send_hex
+    main.o(i.main) refers to main.o(i.sensors_init) for sensors_init
+    main.o(i.main) refers to main.o(i.ble_stack_init) for ble_stack_init
+    main.o(i.main) refers to ble_nus.o(i.ble_nus_init) for ble_nus_init
+    main.o(i.main) refers to main.o(i.gap_params_init) for gap_params_init
+    main.o(i.main) refers to memseta.o(.text) for __aeabi_memclr4
+    main.o(i.main) refers to ble_advdata.o(i.ble_advdata_set) for ble_advdata_set
+    main.o(i.main) refers to main.o(i.advertising_start) for advertising_start
+    main.o(i.main) refers to main.o(i.read_and_send_sensors) for read_and_send_sensors
+    main.o(i.main) refers to main.o(.bss) for .bss
+    main.o(i.main) refers to main.o(i.sensor_timer_handler) for sensor_timer_handler
+    main.o(i.main) refers to main.o(.constdata) for .constdata
+    main.o(i.main) refers to main.o(i.nus_data_handler) for nus_data_handler
+    main.o(i.main) refers to main.o(.data) for .data
+    main.o(i.nus_data_handler) refers to main.o(i.uart_send_str) for uart_send_str
+    main.o(i.nus_data_handler) refers to main.o(i.nrf_uart_event_check) for nrf_uart_event_check
+    main.o(i.on_ble_evt) refers to main.o(i.uart_send_str) for uart_send_str
+    main.o(i.on_ble_evt) refers to app_timer.o(i.app_timer_stop) for app_timer_stop
+    main.o(i.on_ble_evt) refers to main.o(i.advertising_start) for advertising_start
+    main.o(i.on_ble_evt) refers to app_timer.o(i.app_timer_start) for app_timer_start
+    main.o(i.on_ble_evt) refers to main.o(i.uart_send_hex) for uart_send_hex
+    main.o(i.on_ble_evt) refers to main.o(.data) for .data
+    main.o(i.on_ble_evt) refers to main.o(.constdata) for .constdata
+    main.o(i.read_and_send_sensors) refers to memseta.o(.text) for __aeabi_memclr4
+    main.o(i.read_and_send_sensors) refers to main.o(i.uart_send_str) for uart_send_str
+    main.o(i.read_and_send_sensors) refers to printfa.o(i.__0snprintf) for __2snprintf
+    main.o(i.read_and_send_sensors) refers to main.o(i.ble_send_str) for ble_send_str
+    main.o(i.read_and_send_sensors) refers to ntc.o(i.NTC_Read) for NTC_Read
+    main.o(i.read_and_send_sensors) refers to f2d.o(.text) for __aeabi_f2d
+    main.o(i.read_and_send_sensors) refers to mpu6050.o(i.MPU6050_Read) for MPU6050_Read
+    main.o(i.read_and_send_sensors) refers to dflti.o(.text) for __aeabi_i2d
+    main.o(i.read_and_send_sensors) refers to mpu6050.o(i.MPU6050_ProcessData) for MPU6050_ProcessData
+    main.o(i.read_and_send_sensors) refers to max30102.o(i.MAX30102_ReadReg) for MAX30102_ReadReg
+    main.o(i.read_and_send_sensors) refers to max30102.o(i.MAX30102_StartSensor) for MAX30102_StartSensor
+    main.o(i.read_and_send_sensors) refers to nrf_delay.o(i.nrf_delay_ms) for nrf_delay_ms
+    main.o(i.read_and_send_sensors) refers to max30102.o(i.MAX30102_IsFIFOReady) for MAX30102_IsFIFOReady
+    main.o(i.read_and_send_sensors) refers to max30102.o(i.MAX30102_ReadFIFO) for MAX30102_ReadFIFO
+    main.o(i.read_and_send_sensors) refers to max30102.o(i.MAX30102_StopSensor) for MAX30102_StopSensor
+    main.o(i.read_and_send_sensors) refers to hr_spo2_algorithm.o(i.hr_spo2_process) for hr_spo2_process
+    main.o(i.read_and_send_sensors) refers to main.o(.bss) for .bss
+    main.o(i.sensor_timer_handler) refers to main.o(.data) for .data
+    main.o(i.sensor_timer_handler) refers to main.o(.bss) for .bss
+    main.o(i.sensors_init) refers to main.o(i.uart_send_str) for uart_send_str
+    main.o(i.sensors_init) refers to twi_hw_master.o(i.twi_master_init) for twi_master_init
+    main.o(i.sensors_init) refers to mpu6050.o(i.MPU6050_Init) for MPU6050_Init
+    main.o(i.sensors_init) refers to mpu6050.o(i.MPU6050_ReadConfig) for MPU6050_ReadConfig
+    main.o(i.sensors_init) refers to printfa.o(i.__0snprintf) for __2snprintf
+    main.o(i.sensors_init) refers to mpu6050.o(i.MPU6050_ResetSlidingWindow) for MPU6050_ResetSlidingWindow
+    main.o(i.sensors_init) refers to max30102.o(i.MAX30102_Init) for MAX30102_Init
+    main.o(i.sensors_init) refers to max30102.o(i.MAX30102_ReadReg) for MAX30102_ReadReg
+    main.o(i.uart_send_hex) refers to memcpya.o(.text) for __aeabi_memcpy4
+    main.o(i.uart_send_hex) refers to main.o(i.nrf_uart_event_check) for nrf_uart_event_check
+    main.o(i.uart_send_str) refers to main.o(i.nrf_uart_event_check) for nrf_uart_event_check
+    main.o(.constdata) refers to main.o(.bss) for m_sensor_timer_id_data
+    twi_hw_master.o(i.twi_master_clear_bus) refers to twi_hw_master.o(.emb_text) for __asm___15_twi_hw_master_c_959ec897__nrf_delay_us
+    twi_hw_master.o(i.twi_master_init) refers to twi_hw_master.o(i.twi_master_clear_bus) for twi_master_clear_bus
+    twi_hw_master.o(i.twi_master_read) refers to twi_hw_master.o(.emb_text) for __asm___15_twi_hw_master_c_959ec897__nrf_delay_us
+    twi_hw_master.o(i.twi_master_read) refers to twi_hw_master.o(i.twi_master_init) for twi_master_init
+    twi_hw_master.o(i.twi_master_transfer) refers to twi_hw_master.o(i.twi_master_clear_bus) for twi_master_clear_bus
+    twi_hw_master.o(i.twi_master_transfer) refers to twi_hw_master.o(i.twi_master_read) for twi_master_read
+    twi_hw_master.o(i.twi_master_transfer) refers to twi_hw_master.o(i.twi_master_write) for twi_master_write
+    twi_hw_master.o(i.twi_master_write) refers to twi_hw_master.o(.emb_text) for __asm___15_twi_hw_master_c_959ec897__nrf_delay_us
+    twi_hw_master.o(i.twi_master_write) refers to twi_hw_master.o(i.twi_master_init) for twi_master_init
+    nrf_delay.o(i.nrf_delay_ms) refers to nrf_delay.o(.emb_text) for __asm___11_nrf_delay_c_532987f3__nrf_delay_us
+    pstorage.o(i.app_notify) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.app_notify) refers to pstorage.o(.data) for .data
+    pstorage.o(i.app_notify_error_state_transit) refers to pstorage.o(i.app_notify) for app_notify
+    pstorage.o(i.app_notify_error_state_transit) refers to pstorage.o(i.sm_state_change) for sm_state_change
+    pstorage.o(i.app_notify_error_state_transit) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.clear_operation_execute) refers to pstorage.o(i.pstorage_flash_page_size) for pstorage_flash_page_size
+    pstorage.o(i.clear_operation_execute) refers to uidiv.o(.text) for __aeabi_uidivmod
+    pstorage.o(i.clear_operation_execute) refers to pstorage.o(i.sm_state_change) for sm_state_change
+    pstorage.o(i.clear_operation_execute) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.clear_operation_execute) refers to pstorage.o(.data) for .data
+    pstorage.o(i.clear_post_processing_run) refers to pstorage.o(i.command_end_procedure_run) for command_end_procedure_run
+    pstorage.o(i.clear_post_processing_run) refers to pstorage.o(i.sm_state_change) for sm_state_change
+    pstorage.o(i.clear_post_processing_run) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.cmd_process) refers to pstorage.o(i.clear_operation_execute) for clear_operation_execute
+    pstorage.o(i.cmd_process) refers to pstorage.o(i.sm_state_change) for sm_state_change
+    pstorage.o(i.cmd_process) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.cmd_process) refers to pstorage.o(.data) for .data
+    pstorage.o(i.cmd_queue_element_init) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.cmd_queue_enqueue) refers to pstorage.o(i.cmd_process) for cmd_process
+    pstorage.o(i.cmd_queue_enqueue) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.cmd_queue_enqueue) refers to pstorage.o(.data) for .data
+    pstorage.o(i.command_end_procedure_run) refers to pstorage.o(i.app_notify) for app_notify
+    pstorage.o(i.command_end_procedure_run) refers to pstorage.o(i.cmd_queue_element_init) for cmd_queue_element_init
+    pstorage.o(i.command_end_procedure_run) refers to pstorage.o(i.sm_state_change) for sm_state_change
+    pstorage.o(i.command_end_procedure_run) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.data_page_erase_state_run) refers to pstorage.o(i.is_page_erase_required) for is_page_erase_required
+    pstorage.o(i.data_page_erase_state_run) refers to pstorage.o(i.swap_sub_state_state_change) for swap_sub_state_state_change
+    pstorage.o(i.data_page_erase_state_run) refers to pstorage.o(i.clear_post_processing_run) for clear_post_processing_run
+    pstorage.o(i.data_page_erase_state_run) refers to pstorage.o(i.swap_sub_state_err_busy_process) for swap_sub_state_err_busy_process
+    pstorage.o(i.data_page_erase_state_run) refers to pstorage.o(.data) for .data
+    pstorage.o(i.data_to_swap_write_state_run) refers to pstorage.o(i.swap_sub_state_state_change) for swap_sub_state_state_change
+    pstorage.o(i.data_to_swap_write_state_run) refers to pstorage.o(i.swap_sub_state_err_busy_process) for swap_sub_state_err_busy_process
+    pstorage.o(i.data_to_swap_write_state_run) refers to pstorage.o(.data) for .data
+    pstorage.o(i.flash_api_err_code_process) refers to pstorage.o(i.app_notify_error_state_transit) for app_notify_error_state_transit
+    pstorage.o(i.flash_api_err_code_process) refers to pstorage.o(.data) for .data
+    pstorage.o(i.flash_operation_success_run) refers to pstorage.o(i.store_cmd_flash_write_execute) for store_cmd_flash_write_execute
+    pstorage.o(i.flash_operation_success_run) refers to pstorage.o(i.command_end_procedure_run) for command_end_procedure_run
+    pstorage.o(i.flash_operation_success_run) refers to pstorage.o(i.main_state_err_busy_process) for main_state_err_busy_process
+    pstorage.o(i.flash_operation_success_run) refers to pstorage.o(i.is_page_erase_required) for is_page_erase_required
+    pstorage.o(i.flash_operation_success_run) refers to pstorage.o(i.sm_state_change) for sm_state_change
+    pstorage.o(i.flash_operation_success_run) refers to pstorage.o(i.clear_post_processing_run) for clear_post_processing_run
+    pstorage.o(i.flash_operation_success_run) refers to pstorage.o(.data) for .data
+    pstorage.o(i.flash_operation_success_run) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.flash_operation_success_run) refers to pstorage.o(.constdata) for .constdata
+    pstorage.o(i.flash_page_erase) refers to pstorage.o(i.flash_api_err_code_process) for flash_api_err_code_process
+    pstorage.o(i.flash_write) refers to pstorage.o(i.flash_api_err_code_process) for flash_api_err_code_process
+    pstorage.o(i.head_restore_state_run) refers to pstorage.o(i.pstorage_flash_page_size) for pstorage_flash_page_size
+    pstorage.o(i.head_restore_state_run) refers to uidiv.o(.text) for __aeabi_uidivmod
+    pstorage.o(i.head_restore_state_run) refers to pstorage.o(i.is_page_erase_required) for is_page_erase_required
+    pstorage.o(i.head_restore_state_run) refers to pstorage.o(i.swap_sub_state_state_change) for swap_sub_state_state_change
+    pstorage.o(i.head_restore_state_run) refers to pstorage.o(i.clear_post_processing_run) for clear_post_processing_run
+    pstorage.o(i.head_restore_state_run) refers to pstorage.o(i.swap_sub_state_err_busy_process) for swap_sub_state_err_busy_process
+    pstorage.o(i.head_restore_state_run) refers to pstorage.o(.data) for .data
+    pstorage.o(i.head_restore_state_run) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.is_page_erase_required) refers to pstorage.o(i.pstorage_flash_page_size) for pstorage_flash_page_size
+    pstorage.o(i.is_page_erase_required) refers to uidiv.o(.text) for __aeabi_uidivmod
+    pstorage.o(i.is_page_erase_required) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.is_page_erase_required) refers to pstorage.o(.data) for .data
+    pstorage.o(i.main_state_err_busy_process) refers to pstorage.o(i.sm_state_change) for sm_state_change
+    pstorage.o(i.main_state_err_busy_process) refers to pstorage.o(.data) for .data
+    pstorage.o(i.pstorage_access_status_get) refers to pstorage.o(.data) for .data
+    pstorage.o(i.pstorage_access_status_get) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.pstorage_block_identifier_get) refers to pstorage.o(.data) for .data
+    pstorage.o(i.pstorage_block_identifier_get) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.pstorage_clear) refers to pstorage.o(i.is_word_aligned) for is_word_aligned
+    pstorage.o(i.pstorage_clear) refers to uidiv.o(.text) for __aeabi_uidivmod
+    pstorage.o(i.pstorage_clear) refers to pstorage.o(i.cmd_queue_enqueue) for cmd_queue_enqueue
+    pstorage.o(i.pstorage_clear) refers to pstorage.o(.data) for .data
+    pstorage.o(i.pstorage_clear) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.pstorage_flash_page_end) refers to pstorage.o(i.pstorage_flash_page_size) for pstorage_flash_page_size
+    pstorage.o(i.pstorage_flash_page_end) refers to uidiv.o(.text) for __aeabi_uidivmod
+    pstorage.o(i.pstorage_init) refers to pstorage.o(i.cmd_queue_element_init) for cmd_queue_element_init
+    pstorage.o(i.pstorage_init) refers to pstorage.o(i.pstorage_flash_page_end) for pstorage_flash_page_end
+    pstorage.o(i.pstorage_init) refers to pstorage.o(i.pstorage_flash_page_size) for pstorage_flash_page_size
+    pstorage.o(i.pstorage_init) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.pstorage_init) refers to pstorage.o(.data) for .data
+    pstorage.o(i.pstorage_load) refers to pstorage.o(i.is_word_aligned) for is_word_aligned
+    pstorage.o(i.pstorage_load) refers to memcpya.o(.text) for __aeabi_memcpy
+    pstorage.o(i.pstorage_load) refers to pstorage.o(.data) for .data
+    pstorage.o(i.pstorage_load) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.pstorage_register) refers to pstorage.o(i.pstorage_flash_page_size) for pstorage_flash_page_size
+    pstorage.o(i.pstorage_register) refers to pstorage.o(i.pstorage_flash_page_end) for pstorage_flash_page_end
+    pstorage.o(i.pstorage_register) refers to idiv.o(.text) for __aeabi_idivmod
+    pstorage.o(i.pstorage_register) refers to pstorage.o(.data) for .data
+    pstorage.o(i.pstorage_register) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.pstorage_store) refers to pstorage.o(i.is_word_aligned) for is_word_aligned
+    pstorage.o(i.pstorage_store) refers to pstorage.o(i.cmd_queue_enqueue) for cmd_queue_enqueue
+    pstorage.o(i.pstorage_store) refers to pstorage.o(.data) for .data
+    pstorage.o(i.pstorage_store) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.pstorage_sys_event_handler) refers to pstorage.o(i.sm_state_change) for sm_state_change
+    pstorage.o(i.pstorage_sys_event_handler) refers to pstorage.o(i.swap_sub_state_state_change) for swap_sub_state_state_change
+    pstorage.o(i.pstorage_sys_event_handler) refers to pstorage.o(i.app_notify_error_state_transit) for app_notify_error_state_transit
+    pstorage.o(i.pstorage_sys_event_handler) refers to pstorage.o(i.flash_operation_success_run) for flash_operation_success_run
+    pstorage.o(i.pstorage_sys_event_handler) refers to pstorage.o(.data) for .data
+    pstorage.o(i.pstorage_update) refers to pstorage.o(i.is_word_aligned) for is_word_aligned
+    pstorage.o(i.pstorage_update) refers to pstorage.o(i.cmd_queue_enqueue) for cmd_queue_enqueue
+    pstorage.o(i.pstorage_update) refers to pstorage.o(.data) for .data
+    pstorage.o(i.pstorage_update) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.sm_state_change) refers to pstorage.o(i.flash_page_erase) for flash_page_erase
+    pstorage.o(i.sm_state_change) refers to pstorage.o(i.cmd_process) for cmd_process
+    pstorage.o(i.sm_state_change) refers to pstorage.o(i.store_cmd_flash_write_execute) for store_cmd_flash_write_execute
+    pstorage.o(i.sm_state_change) refers to pstorage.o(i.state_data_erase_swap_entry_run) for state_data_erase_swap_entry_run
+    pstorage.o(i.sm_state_change) refers to pstorage.o(.data) for .data
+    pstorage.o(i.sm_state_change) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.state_data_erase_swap_entry_run) refers to pstorage.o(i.pstorage_flash_page_size) for pstorage_flash_page_size
+    pstorage.o(i.state_data_erase_swap_entry_run) refers to uidiv.o(.text) for __aeabi_uidivmod
+    pstorage.o(i.state_data_erase_swap_entry_run) refers to pstorage.o(i.swap_sub_state_state_change) for swap_sub_state_state_change
+    pstorage.o(i.state_data_erase_swap_entry_run) refers to pstorage.o(.data) for .data
+    pstorage.o(i.state_data_erase_swap_entry_run) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.state_erase_data_page_entry_run) refers to pstorage.o(i.flash_page_erase) for flash_page_erase
+    pstorage.o(i.state_erase_data_page_entry_run) refers to pstorage.o(.data) for .data
+    pstorage.o(i.state_restore_head_entry_run) refers to pstorage.o(i.pstorage_flash_page_end) for pstorage_flash_page_end
+    pstorage.o(i.state_restore_head_entry_run) refers to pstorage.o(i.pstorage_flash_page_size) for pstorage_flash_page_size
+    pstorage.o(i.state_restore_head_entry_run) refers to pstorage.o(i.flash_write) for flash_write
+    pstorage.o(i.state_restore_head_entry_run) refers to pstorage.o(.data) for .data
+    pstorage.o(i.state_restore_tail_entry_run) refers to pstorage.o(i.pstorage_flash_page_size) for pstorage_flash_page_size
+    pstorage.o(i.state_restore_tail_entry_run) refers to uidiv.o(.text) for __aeabi_uidivmod
+    pstorage.o(i.state_restore_tail_entry_run) refers to pstorage.o(i.pstorage_flash_page_end) for pstorage_flash_page_end
+    pstorage.o(i.state_restore_tail_entry_run) refers to pstorage.o(i.flash_write) for flash_write
+    pstorage.o(i.state_restore_tail_entry_run) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.state_restore_tail_entry_run) refers to pstorage.o(.data) for .data
+    pstorage.o(i.state_swap_erase_entry_run) refers to pstorage.o(i.pstorage_flash_page_size) for pstorage_flash_page_size
+    pstorage.o(i.state_swap_erase_entry_run) refers to pstorage.o(i.pstorage_flash_page_end) for pstorage_flash_page_end
+    pstorage.o(i.state_swap_erase_entry_run) refers to uidiv.o(.text) for __aeabi_uidivmod
+    pstorage.o(i.state_swap_erase_entry_run) refers to pstorage.o(i.flash_page_erase) for flash_page_erase
+    pstorage.o(i.state_write_data_swap_entry_run) refers to pstorage.o(i.pstorage_flash_page_size) for pstorage_flash_page_size
+    pstorage.o(i.state_write_data_swap_entry_run) refers to pstorage.o(i.pstorage_flash_page_end) for pstorage_flash_page_end
+    pstorage.o(i.state_write_data_swap_entry_run) refers to pstorage.o(i.flash_write) for flash_write
+    pstorage.o(i.state_write_data_swap_entry_run) refers to pstorage.o(.data) for .data
+    pstorage.o(i.store_cmd_flash_write_execute) refers to pstorage.o(i.pstorage_flash_page_size) for pstorage_flash_page_size
+    pstorage.o(i.store_cmd_flash_write_execute) refers to pstorage.o(i.flash_write) for flash_write
+    pstorage.o(i.store_cmd_flash_write_execute) refers to pstorage.o(.bss) for .bss
+    pstorage.o(i.store_cmd_flash_write_execute) refers to pstorage.o(.data) for .data
+    pstorage.o(i.swap_erase_state_run) refers to pstorage.o(i.swap_sub_state_state_change) for swap_sub_state_state_change
+    pstorage.o(i.swap_erase_state_run) refers to pstorage.o(i.swap_sub_state_err_busy_process) for swap_sub_state_err_busy_process
+    pstorage.o(i.swap_erase_state_run) refers to pstorage.o(.data) for .data
+    pstorage.o(i.swap_sub_state_err_busy_process) refers to pstorage.o(i.swap_sub_state_state_change) for swap_sub_state_state_change
+    pstorage.o(i.swap_sub_state_err_busy_process) refers to pstorage.o(.data) for .data
+    pstorage.o(i.swap_sub_state_state_change) refers to pstorage.o(.data) for .data
+    pstorage.o(i.swap_sub_state_state_change) refers to pstorage.o(.constdata) for .constdata
+    pstorage.o(i.tail_restore_state_run) refers to pstorage.o(i.clear_post_processing_run) for clear_post_processing_run
+    pstorage.o(i.tail_restore_state_run) refers to pstorage.o(i.swap_sub_state_err_busy_process) for swap_sub_state_err_busy_process
+    pstorage.o(i.tail_restore_state_run) refers to pstorage.o(.data) for .data
+    pstorage.o(.constdata) refers to pstorage.o(i.state_swap_erase_entry_run) for state_swap_erase_entry_run
+    pstorage.o(.constdata) refers to pstorage.o(i.state_write_data_swap_entry_run) for state_write_data_swap_entry_run
+    pstorage.o(.constdata) refers to pstorage.o(i.state_erase_data_page_entry_run) for state_erase_data_page_entry_run
+    pstorage.o(.constdata) refers to pstorage.o(i.state_restore_tail_entry_run) for state_restore_tail_entry_run
+    pstorage.o(.constdata) refers to pstorage.o(i.state_restore_head_entry_run) for state_restore_head_entry_run
+    pstorage.o(.constdata) refers to pstorage.o(i.swap_erase_state_run) for swap_erase_state_run
+    pstorage.o(.constdata) refers to pstorage.o(i.data_to_swap_write_state_run) for data_to_swap_write_state_run
+    pstorage.o(.constdata) refers to pstorage.o(i.data_page_erase_state_run) for data_page_erase_state_run
+    pstorage.o(.constdata) refers to pstorage.o(i.tail_restore_state_run) for tail_restore_state_run
+    pstorage.o(.constdata) refers to pstorage.o(i.head_restore_state_run) for head_restore_state_run
+    ble_nus.o(i.ble_nus_init) refers to ble_nus.o(i.rx_char_add) for rx_char_add
+    ble_nus.o(i.ble_nus_init) refers to ble_nus.o(i.tx_char_add) for tx_char_add
+    ble_nus.o(i.ble_nus_init) refers to ble_nus.o(.constdata) for .constdata
+    ble_nus.o(i.rx_char_add) refers to memseta.o(.text) for __aeabi_memclr4
+    ble_nus.o(i.tx_char_add) refers to memseta.o(.text) for __aeabi_memclr4
+    ble_advdata.o(i.adv_data_encode) refers to ble_advdata.o(i.le_role_encode) for le_role_encode
+    ble_advdata.o(i.adv_data_encode) refers to ble_advdata.o(i.ble_device_addr_encode) for ble_device_addr_encode
+    ble_advdata.o(i.adv_data_encode) refers to ble_advdata.o(i.uint16_encode) for uint16_encode
+    ble_advdata.o(i.adv_data_encode) refers to ble_advdata.o(i.uuid_list_encode) for uuid_list_encode
+    ble_advdata.o(i.adv_data_encode) refers to ble_advdata.o(i.conn_int_encode) for conn_int_encode
+    ble_advdata.o(i.adv_data_encode) refers to ble_advdata.o(i.manuf_specific_data_encode) for manuf_specific_data_encode
+    ble_advdata.o(i.adv_data_encode) refers to ble_advdata.o(i.service_data_encode) for service_data_encode
+    ble_advdata.o(i.adv_data_encode) refers to ble_advdata.o(i.name_encode) for name_encode
+    ble_advdata.o(i.ble_advdata_set) refers to ble_advdata.o(i.adv_data_encode) for adv_data_encode
+    ble_advdata.o(i.ble_device_addr_encode) refers to memcpya.o(.text) for __aeabi_memcpy
+    ble_advdata.o(i.conn_int_encode) refers to ble_advdata.o(i.uint16_encode) for uint16_encode
+    ble_advdata.o(i.manuf_specific_data_encode) refers to ble_advdata.o(i.uint16_encode) for uint16_encode
+    ble_advdata.o(i.manuf_specific_data_encode) refers to memcpya.o(.text) for __aeabi_memcpy
+    ble_advdata.o(i.service_data_encode) refers to ble_advdata.o(i.uint16_encode) for uint16_encode
+    ble_advdata.o(i.service_data_encode) refers to memcpya.o(.text) for __aeabi_memcpy
+    ble_advdata.o(i.uuid_list_encode) refers to ble_advdata.o(i.uuid_list_sized_encode) for uuid_list_sized_encode
+    ble_srv_common.o(i.ble_srv_ascii_to_utf8) refers to strlen.o(.text) for strlen
+    ble_srv_common.o(i.characteristic_add) refers to ble_srv_common.o(i.set_security_req) for set_security_req
+    ble_srv_common.o(i.characteristic_add) refers to memseta.o(.text) for __aeabi_memclr4
+    ble_srv_common.o(i.descriptor_add) refers to memseta.o(.text) for __aeabi_memclr4
+    ble_srv_common.o(i.descriptor_add) refers to ble_srv_common.o(i.set_security_req) for set_security_req
+    ble_srv_common.o(i.set_security_req) refers to ble_srv_common.o(i.__ARM_common_switch8) for __ARM_common_switch8
+    ble_conn_params.o(i.ble_conn_params_change_conn_params) refers to memcpya.o(.text) for __aeabi_memcpy
+    ble_conn_params.o(i.ble_conn_params_change_conn_params) refers to ble_conn_params.o(i.is_conn_params_ok) for is_conn_params_ok
+    ble_conn_params.o(i.ble_conn_params_change_conn_params) refers to ble_conn_params.o(.data) for .data
+    ble_conn_params.o(i.ble_conn_params_change_conn_params) refers to ble_conn_params.o(.bss) for .bss
+    ble_conn_params.o(i.ble_conn_params_init) refers to memcpya.o(.text) for __aeabi_memcpy4
+    ble_conn_params.o(i.ble_conn_params_init) refers to app_timer.o(i.app_timer_create) for app_timer_create
+    ble_conn_params.o(i.ble_conn_params_init) refers to ble_conn_params.o(.bss) for .bss
+    ble_conn_params.o(i.ble_conn_params_init) refers to ble_conn_params.o(.data) for .data
+    ble_conn_params.o(i.ble_conn_params_init) refers to ble_conn_params.o(i.update_timeout_handler) for update_timeout_handler
+    ble_conn_params.o(i.ble_conn_params_init) refers to ble_conn_params.o(.constdata) for .constdata
+    ble_conn_params.o(i.ble_conn_params_on_ble_evt) refers to memcpya.o(.text) for __aeabi_memcpy
+    ble_conn_params.o(i.ble_conn_params_on_ble_evt) refers to ble_conn_params.o(i.conn_params_negotiation) for conn_params_negotiation
+    ble_conn_params.o(i.ble_conn_params_on_ble_evt) refers to app_timer.o(i.app_timer_stop) for app_timer_stop
+    ble_conn_params.o(i.ble_conn_params_on_ble_evt) refers to ble_conn_params.o(.data) for .data
+    ble_conn_params.o(i.ble_conn_params_on_ble_evt) refers to ble_conn_params.o(.bss) for .bss
+    ble_conn_params.o(i.ble_conn_params_on_ble_evt) refers to ble_conn_params.o(.constdata) for .constdata
+    ble_conn_params.o(i.ble_conn_params_stop) refers to app_timer.o(i.app_timer_stop) for app_timer_stop
+    ble_conn_params.o(i.ble_conn_params_stop) refers to ble_conn_params.o(.constdata) for .constdata
+    ble_conn_params.o(i.conn_params_negotiation) refers to ble_conn_params.o(i.is_conn_params_ok) for is_conn_params_ok
+    ble_conn_params.o(i.conn_params_negotiation) refers to app_timer.o(i.app_timer_start) for app_timer_start
+    ble_conn_params.o(i.conn_params_negotiation) refers to ble_conn_params.o(.data) for .data
+    ble_conn_params.o(i.conn_params_negotiation) refers to ble_conn_params.o(.bss) for .bss
+    ble_conn_params.o(i.conn_params_negotiation) refers to ble_conn_params.o(.constdata) for .constdata
+    ble_conn_params.o(i.is_conn_params_ok) refers to ble_conn_params.o(.data) for .data
+    ble_conn_params.o(i.update_timeout_handler) refers to ble_conn_params.o(.data) for .data
+    ble_conn_params.o(i.update_timeout_handler) refers to ble_conn_params.o(.bss) for .bss
+    ble_conn_params.o(.constdata) refers to ble_conn_params.o(.bss) for m_conn_params_timer_id_data
+    ble_advertising.o(i.ble_advertising_init) refers to memcpya.o(.text) for __aeabi_memcpy4
+    ble_advertising.o(i.ble_advertising_init) refers to ble_advertising.o(i.ble_advertising_peer_address_clear) for ble_advertising_peer_address_clear
+    ble_advertising.o(i.ble_advertising_init) refers to memseta.o(.text) for __aeabi_memclr4
+    ble_advertising.o(i.ble_advertising_init) refers to ble_advdata.o(i.ble_advdata_set) for ble_advdata_set
+    ble_advertising.o(i.ble_advertising_init) refers to ble_advertising.o(.data) for .data
+    ble_advertising.o(i.ble_advertising_init) refers to ble_advertising.o(.bss) for .bss
+    ble_advertising.o(i.ble_advertising_on_ble_evt) refers to ble_advertising.o(i.ble_advertising_start) for ble_advertising_start
+    ble_advertising.o(i.ble_advertising_on_ble_evt) refers to ble_advertising.o(.data) for .data
+    ble_advertising.o(i.ble_advertising_on_sys_evt) refers to ble_advertising.o(i.ble_advertising_start) for ble_advertising_start
+    ble_advertising.o(i.ble_advertising_on_sys_evt) refers to ble_advertising.o(.data) for .data
+    ble_advertising.o(i.ble_advertising_peer_addr_reply) refers to ble_advertising.o(.data) for .data
+    ble_advertising.o(i.ble_advertising_peer_address_clear) refers to memseta.o(.text) for __aeabi_memclr4
+    ble_advertising.o(i.ble_advertising_peer_address_clear) refers to ble_advertising.o(.data) for .data
+    ble_advertising.o(i.ble_advertising_restart_without_whitelist) refers to ble_advertising.o(i.ble_advertising_start) for ble_advertising_start
+    ble_advertising.o(i.ble_advertising_restart_without_whitelist) refers to ble_advertising.o(.bss) for .bss
+    ble_advertising.o(i.ble_advertising_restart_without_whitelist) refers to ble_advertising.o(.data) for .data
+    ble_advertising.o(i.ble_advertising_start) refers to pstorage.o(i.pstorage_access_status_get) for pstorage_access_status_get
+    ble_advertising.o(i.ble_advertising_start) refers to ble_advertising.o(i.ble_advertising_peer_address_clear) for ble_advertising_peer_address_clear
+    ble_advertising.o(i.ble_advertising_start) refers to ble_advertising.o(i.peer_address_exists) for peer_address_exists
+    ble_advertising.o(i.ble_advertising_start) refers to memseta.o(.text) for __aeabi_memclr4
+    ble_advertising.o(i.ble_advertising_start) refers to ble_advertising.o(i.whitelist_has_entries) for whitelist_has_entries
+    ble_advertising.o(i.ble_advertising_start) refers to ble_advdata.o(i.ble_advdata_set) for ble_advdata_set
+    ble_advertising.o(i.ble_advertising_start) refers to ble_advertising.o(.data) for .data
+    ble_advertising.o(i.ble_advertising_start) refers to ble_advertising.o(.bss) for .bss
+    ble_advertising.o(i.ble_advertising_whitelist_reply) refers to ble_advertising.o(.data) for .data
+    ble_advertising.o(i.ble_advertising_whitelist_reply) refers to ble_advertising.o(.bss) for .bss
+    softdevice_handler.o(i.SWI2_IRQHandler) refers to main.o(i.app_error_handler) for app_error_handler
+    softdevice_handler.o(i.SWI2_IRQHandler) refers to softdevice_handler.o(i.intern_softdevice_events_execute) for intern_softdevice_events_execute
+    softdevice_handler.o(i.SWI2_IRQHandler) refers to softdevice_handler.o(.data) for .data
+    softdevice_handler.o(i.intern_softdevice_events_execute) refers to main.o(i.app_error_handler) for app_error_handler
+    softdevice_handler.o(i.intern_softdevice_events_execute) refers to softdevice_handler.o(.data) for .data
+    softdevice_handler.o(i.softdevice_assertion_handler) refers (Weak) to main.o(i.assert_nrf_callback) for assert_nrf_callback
+    softdevice_handler.o(i.softdevice_ble_evt_handler_set) refers to softdevice_handler.o(.data) for .data
+    softdevice_handler.o(i.softdevice_handler_init) refers to softdevice_handler.o(.data) for .data
+    softdevice_handler.o(i.softdevice_handler_init) refers to softdevice_handler.o(i.softdevice_assertion_handler) for softdevice_assertion_handler
+    softdevice_handler.o(i.softdevice_handler_isEnabled) refers to softdevice_handler.o(.data) for .data
+    softdevice_handler.o(i.softdevice_handler_sd_disable) refers to softdevice_handler.o(.data) for .data
+    softdevice_handler.o(i.softdevice_sys_evt_handler_set) refers to softdevice_handler.o(.data) for .data
+    app_timer.o(i.RTC1_IRQHandler) refers to app_timer.o(i.timer_timeouts_check) for timer_timeouts_check
+    app_timer.o(i.SWI0_IRQHandler) refers to app_timer.o(i.timer_list_handler) for timer_list_handler
+    app_timer.o(i.app_timer_create) refers to app_timer.o(.data) for .data
+    app_timer.o(i.app_timer_init) refers to app_timer.o(i.rtc1_stop) for rtc1_stop
+    app_timer.o(i.app_timer_init) refers to app_timer.o(i.__NVIC_ClearPendingIRQ) for __NVIC_ClearPendingIRQ
+    app_timer.o(i.app_timer_init) refers to app_timer.o(i.__NVIC_SetPriority) for __NVIC_SetPriority
+    app_timer.o(i.app_timer_init) refers to app_timer.o(i.__NVIC_EnableIRQ) for __NVIC_EnableIRQ
+    app_timer.o(i.app_timer_init) refers to app_timer.o(.data) for .data
+    app_timer.o(i.app_timer_start) refers to app_timer.o(i.user_id_get) for user_id_get
+    app_timer.o(i.app_timer_start) refers to app_timer.o(i.user_op_alloc) for user_op_alloc
+    app_timer.o(i.app_timer_start) refers to app_timer.o(i.__NVIC_SetPendingIRQ) for __NVIC_SetPendingIRQ
+    app_timer.o(i.app_timer_start) refers to app_timer.o(.data) for .data
+    app_timer.o(i.app_timer_stop) refers to app_timer.o(i.user_id_get) for user_id_get
+    app_timer.o(i.app_timer_stop) refers to app_timer.o(i.user_op_alloc) for user_op_alloc
+    app_timer.o(i.app_timer_stop) refers to app_timer.o(i.__NVIC_SetPendingIRQ) for __NVIC_SetPendingIRQ
+    app_timer.o(i.app_timer_stop) refers to app_timer.o(.data) for .data
+    app_timer.o(i.app_timer_stop_all) refers to app_timer.o(i.user_id_get) for user_id_get
+    app_timer.o(i.app_timer_stop_all) refers to app_timer.o(i.user_op_alloc) for user_op_alloc
+    app_timer.o(i.app_timer_stop_all) refers to app_timer.o(i.__NVIC_SetPendingIRQ) for __NVIC_SetPendingIRQ
+    app_timer.o(i.app_timer_stop_all) refers to app_timer.o(.data) for .data
+    app_timer.o(i.compare_reg_update) refers to app_timer.o(i.__NVIC_ClearPendingIRQ) for __NVIC_ClearPendingIRQ
+    app_timer.o(i.compare_reg_update) refers to app_timer.o(i.__NVIC_EnableIRQ) for __NVIC_EnableIRQ
+    app_timer.o(i.compare_reg_update) refers to app_timer.o(.emb_text) for __asm___11_app_timer_c_cd27f9c3__nrf_delay_us
+    app_timer.o(i.compare_reg_update) refers to app_timer.o(i.__NVIC_SetPendingIRQ) for __NVIC_SetPendingIRQ
+    app_timer.o(i.compare_reg_update) refers to app_timer.o(i.rtc1_stop) for rtc1_stop
+    app_timer.o(i.compare_reg_update) refers to app_timer.o(.data) for .data
+    app_timer.o(i.elapsed_ticks_acquire) refers to app_timer.o(.data) for .data
+    app_timer.o(i.list_deletions_handler) refers to app_timer.o(.data) for .data
+    app_timer.o(i.list_insertions_handler) refers to app_timer.o(i.timer_list_insert) for timer_list_insert
+    app_timer.o(i.list_insertions_handler) refers to app_timer.o(.data) for .data
+    app_timer.o(i.rtc1_stop) refers to app_timer.o(.emb_text) for __asm___11_app_timer_c_cd27f9c3__nrf_delay_us
+    app_timer.o(i.rtc1_stop) refers to app_timer.o(.data) for .data
+    app_timer.o(i.timer_list_handler) refers to app_timer.o(i.elapsed_ticks_acquire) for elapsed_ticks_acquire
+    app_timer.o(i.timer_list_handler) refers to app_timer.o(i.list_deletions_handler) for list_deletions_handler
+    app_timer.o(i.timer_list_handler) refers to app_timer.o(i.list_insertions_handler) for list_insertions_handler
+    app_timer.o(i.timer_list_handler) refers to app_timer.o(i.compare_reg_update) for compare_reg_update
+    app_timer.o(i.timer_list_handler) refers to app_timer.o(.data) for .data
+    app_timer.o(i.timer_list_insert) refers to app_timer.o(.data) for .data
+    app_timer.o(i.timer_timeouts_check) refers to main.o(i.app_error_handler) for app_error_handler
+    app_timer.o(i.timer_timeouts_check) refers to app_timer.o(i.__NVIC_SetPendingIRQ) for __NVIC_SetPendingIRQ
+    app_timer.o(i.timer_timeouts_check) refers to app_timer.o(.data) for .data
+    app_util_platform.o(i.critical_region_enter) refers to app_util_platform.o(.data) for .data
+    app_util_platform.o(i.critical_region_exit) refers to app_util_platform.o(.data) for .data
+    arm_startup_nrf51.o(RESET) refers to arm_startup_nrf51.o(STACK) for __initial_sp
+    arm_startup_nrf51.o(RESET) refers to arm_startup_nrf51.o(.text) for Reset_Handler
+    arm_startup_nrf51.o(RESET) refers to app_timer.o(i.RTC1_IRQHandler) for RTC1_IRQHandler
+    arm_startup_nrf51.o(RESET) refers to app_timer.o(i.SWI0_IRQHandler) for SWI0_IRQHandler
+    arm_startup_nrf51.o(RESET) refers to softdevice_handler.o(i.SWI2_IRQHandler) for SWI2_IRQHandler
+    arm_startup_nrf51.o(.text) refers to system_nrf51.o(i.SystemInit) for SystemInit
+    arm_startup_nrf51.o(.text) refers to entry.o(.ARM.Collect$$$$00000000) for __main
+    system_nrf51.o(i.SystemCoreClockUpdate) refers to system_nrf51.o(.data) for .data
+    system_nrf51.o(i.SystemInit) refers to system_nrf51.o(.data) for .data
+    logf.o(i.__softfp_logf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    logf.o(i.__softfp_logf) refers to logf.o(i.logf) for logf
+    logf.o(i.logf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    logf.o(i.logf) refers to fadd.o(.text) for __aeabi_fadd
+    logf.o(i.logf) refers to fdiv.o(.text) for __aeabi_fdiv
+    logf.o(i.logf) refers to fmul.o(.text) for __aeabi_fmul
+    logf.o(i.logf) refers to fflti.o(.text) for __aeabi_i2f
+    logf.o(i.logf) refers to fscalb.o(.text) for __ARM_scalbnf
+    logf.o(i.logf) refers to funder.o(i.__mathlib_flt_infnan) for __mathlib_flt_infnan
+    logf.o(i.logf) refers to errno.o(i.__set_errno) for __set_errno
+    logf.o(i.logf) refers to funder.o(i.__mathlib_flt_invalid) for __mathlib_flt_invalid
+    logf.o(i.logf) refers to funder.o(i.__mathlib_flt_divzero) for __mathlib_flt_divzero
+    logf.o(i.logf) refers to logf.o(.constdata) for .constdata
+    logf.o(.constdata) refers (Special) to iusefp.o(.text) for __I$use$fp
+    logf_x.o(i.____softfp_logf$lsc) refers (Special) to iusefp.o(.text) for __I$use$fp
+    logf_x.o(i.____softfp_logf$lsc) refers to logf_x.o(i.__logf$lsc) for __logf$lsc
+    logf_x.o(i.__logf$lsc) refers (Special) to iusefp.o(.text) for __I$use$fp
+    logf_x.o(i.__logf$lsc) refers to fadd.o(.text) for __aeabi_fadd
+    logf_x.o(i.__logf$lsc) refers to fdiv.o(.text) for __aeabi_fdiv
+    logf_x.o(i.__logf$lsc) refers to fmul.o(.text) for __aeabi_fmul
+    logf_x.o(i.__logf$lsc) refers to fflti.o(.text) for __aeabi_i2f
+    logf_x.o(i.__logf$lsc) refers to fscalb.o(.text) for __ARM_scalbnf
+    logf_x.o(i.__logf$lsc) refers to funder.o(i.__mathlib_flt_infnan) for __mathlib_flt_infnan
+    logf_x.o(i.__logf$lsc) refers to errno.o(i.__set_errno) for __set_errno
+    logf_x.o(i.__logf$lsc) refers to logf_x.o(.constdata) for .constdata
+    logf_x.o(.constdata) refers (Special) to iusefp.o(.text) for __I$use$fp
+    sqrt.o(i.__softfp_sqrt) refers (Special) to iusefp.o(.text) for __I$use$fp
+    sqrt.o(i.__softfp_sqrt) refers to dsqrt.o(.text) for _dsqrt
+    sqrt.o(i.__softfp_sqrt) refers to errno.o(i.__set_errno) for __set_errno
+    sqrt.o(i.sqrt) refers (Special) to iusefp.o(.text) for __I$use$fp
+    sqrt.o(i.sqrt) refers to dsqrt.o(.text) for _dsqrt
+    sqrt.o(i.sqrt) refers to errno.o(i.__set_errno) for __set_errno
+    sqrt_x.o(i.____softfp_sqrt$lsc) refers (Special) to iusefp.o(.text) for __I$use$fp
+    sqrt_x.o(i.____softfp_sqrt$lsc) refers to cdcmple.o(.text) for __aeabi_cdcmple
+    sqrt_x.o(i.____softfp_sqrt$lsc) refers to errno.o(i.__set_errno) for __set_errno
+    sqrt_x.o(i.____softfp_sqrt$lsc) refers to dsqrt.o(.text) for _dsqrt
+    sqrt_x.o(i.__sqrt$lsc) refers (Special) to iusefp.o(.text) for __I$use$fp
+    sqrt_x.o(i.__sqrt$lsc) refers to cdcmple.o(.text) for __aeabi_cdcmple
+    sqrt_x.o(i.__sqrt$lsc) refers to errno.o(i.__set_errno) for __set_errno
+    sqrt_x.o(i.__sqrt$lsc) refers to dsqrt.o(.text) for _dsqrt
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry10a.o(.ARM.Collect$$$$0000000F) for __rt_final_cpp
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry11a.o(.ARM.Collect$$$$00000011) for __rt_final_exit
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry12b.o(.ARM.Collect$$$$0000000E) for __rt_lib_shutdown_fini
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry7b.o(.ARM.Collect$$$$00000008) for _main_clock
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry8b.o(.ARM.Collect$$$$0000000A) for _main_cpp_init
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry9a.o(.ARM.Collect$$$$0000000B) for _main_init
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry5.o(.ARM.Collect$$$$00000004) for _main_scatterload
+    entry.o(.ARM.Collect$$$$00000000) refers (Special) to entry2.o(.ARM.Collect$$$$00000001) for _main_stk
+    idiv.o(.text) refers to uidiv.o(.text) for __aeabi_uidivmod
+    printfb.o(i.__0fprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0fprintf$bare) refers to fputc.o(i.fputc) for fputc
+    printfb.o(i.__0printf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0printf$bare) refers to fputc.o(i.fputc) for fputc
+    printfb.o(i.__0printf$bare) refers to stdout.o(.data) for __stdout
+    printfb.o(i.__0snprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0snprintf$bare) refers to printfb.o(i._snputc) for _snputc
+    printfb.o(i.__0sprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0sprintf$bare) refers to printfb.o(i._sputc) for _sputc
+    printfb.o(i.__0vfprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0vfprintf$bare) refers to fputc.o(i.fputc) for fputc
+    printfb.o(i.__0vprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0vprintf$bare) refers to fputc.o(i.fputc) for fputc
+    printfb.o(i.__0vprintf$bare) refers to stdout.o(.data) for __stdout
+    printfb.o(i.__0vsnprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0vsnprintf$bare) refers to printfb.o(i._snputc) for _snputc
+    printfb.o(i.__0vsprintf$bare) refers to printfb.o(i._printf_core) for _printf_core
+    printfb.o(i.__0vsprintf$bare) refers to printfb.o(i._sputc) for _sputc
+    printf0.o(i.__0fprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0fprintf$0) refers to fputc.o(i.fputc) for fputc
+    printf0.o(i.__0printf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0printf$0) refers to fputc.o(i.fputc) for fputc
+    printf0.o(i.__0printf$0) refers to stdout.o(.data) for __stdout
+    printf0.o(i.__0snprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0snprintf$0) refers to printf0.o(i._snputc) for _snputc
+    printf0.o(i.__0sprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0sprintf$0) refers to printf0.o(i._sputc) for _sputc
+    printf0.o(i.__0vfprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0vfprintf$0) refers to fputc.o(i.fputc) for fputc
+    printf0.o(i.__0vprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0vprintf$0) refers to fputc.o(i.fputc) for fputc
+    printf0.o(i.__0vprintf$0) refers to stdout.o(.data) for __stdout
+    printf0.o(i.__0vsnprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0vsnprintf$0) refers to printf0.o(i._snputc) for _snputc
+    printf0.o(i.__0vsprintf$0) refers to printf0.o(i._printf_core) for _printf_core
+    printf0.o(i.__0vsprintf$0) refers to printf0.o(i._sputc) for _sputc
+    printf1.o(i.__0fprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0fprintf$1) refers to fputc.o(i.fputc) for fputc
+    printf1.o(i.__0printf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0printf$1) refers to fputc.o(i.fputc) for fputc
+    printf1.o(i.__0printf$1) refers to stdout.o(.data) for __stdout
+    printf1.o(i.__0snprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0snprintf$1) refers to printf1.o(i._snputc) for _snputc
+    printf1.o(i.__0sprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0sprintf$1) refers to printf1.o(i._sputc) for _sputc
+    printf1.o(i.__0vfprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0vfprintf$1) refers to fputc.o(i.fputc) for fputc
+    printf1.o(i.__0vprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0vprintf$1) refers to fputc.o(i.fputc) for fputc
+    printf1.o(i.__0vprintf$1) refers to stdout.o(.data) for __stdout
+    printf1.o(i.__0vsnprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0vsnprintf$1) refers to printf1.o(i._snputc) for _snputc
+    printf1.o(i.__0vsprintf$1) refers to printf1.o(i._printf_core) for _printf_core
+    printf1.o(i.__0vsprintf$1) refers to printf1.o(i._sputc) for _sputc
+    printf1.o(i._printf_core) refers to uidiv.o(.text) for __aeabi_uidivmod
+    printf2.o(i.__0fprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0fprintf$2) refers to fputc.o(i.fputc) for fputc
+    printf2.o(i.__0printf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0printf$2) refers to fputc.o(i.fputc) for fputc
+    printf2.o(i.__0printf$2) refers to stdout.o(.data) for __stdout
+    printf2.o(i.__0snprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0snprintf$2) refers to printf2.o(i._snputc) for _snputc
+    printf2.o(i.__0sprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0sprintf$2) refers to printf2.o(i._sputc) for _sputc
+    printf2.o(i.__0vfprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0vfprintf$2) refers to fputc.o(i.fputc) for fputc
+    printf2.o(i.__0vprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0vprintf$2) refers to fputc.o(i.fputc) for fputc
+    printf2.o(i.__0vprintf$2) refers to stdout.o(.data) for __stdout
+    printf2.o(i.__0vsnprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0vsnprintf$2) refers to printf2.o(i._snputc) for _snputc
+    printf2.o(i.__0vsprintf$2) refers to printf2.o(i._printf_core) for _printf_core
+    printf2.o(i.__0vsprintf$2) refers to printf2.o(i._sputc) for _sputc
+    printf3.o(i.__0fprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0fprintf$3) refers to fputc.o(i.fputc) for fputc
+    printf3.o(i.__0printf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0printf$3) refers to fputc.o(i.fputc) for fputc
+    printf3.o(i.__0printf$3) refers to stdout.o(.data) for __stdout
+    printf3.o(i.__0snprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0snprintf$3) refers to printf3.o(i._snputc) for _snputc
+    printf3.o(i.__0sprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0sprintf$3) refers to printf3.o(i._sputc) for _sputc
+    printf3.o(i.__0vfprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0vfprintf$3) refers to fputc.o(i.fputc) for fputc
+    printf3.o(i.__0vprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0vprintf$3) refers to fputc.o(i.fputc) for fputc
+    printf3.o(i.__0vprintf$3) refers to stdout.o(.data) for __stdout
+    printf3.o(i.__0vsnprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0vsnprintf$3) refers to printf3.o(i._snputc) for _snputc
+    printf3.o(i.__0vsprintf$3) refers to printf3.o(i._printf_core) for _printf_core
+    printf3.o(i.__0vsprintf$3) refers to printf3.o(i._sputc) for _sputc
+    printf3.o(i._printf_core) refers to uidiv.o(.text) for __aeabi_uidivmod
+    printf4.o(i.__0fprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0fprintf$4) refers to fputc.o(i.fputc) for fputc
+    printf4.o(i.__0printf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0printf$4) refers to fputc.o(i.fputc) for fputc
+    printf4.o(i.__0printf$4) refers to stdout.o(.data) for __stdout
+    printf4.o(i.__0snprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0snprintf$4) refers to printf4.o(i._snputc) for _snputc
+    printf4.o(i.__0sprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0sprintf$4) refers to printf4.o(i._sputc) for _sputc
+    printf4.o(i.__0vfprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0vfprintf$4) refers to fputc.o(i.fputc) for fputc
+    printf4.o(i.__0vprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0vprintf$4) refers to fputc.o(i.fputc) for fputc
+    printf4.o(i.__0vprintf$4) refers to stdout.o(.data) for __stdout
+    printf4.o(i.__0vsnprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0vsnprintf$4) refers to printf4.o(i._snputc) for _snputc
+    printf4.o(i.__0vsprintf$4) refers to printf4.o(i._printf_core) for _printf_core
+    printf4.o(i.__0vsprintf$4) refers to printf4.o(i._sputc) for _sputc
+    printf4.o(i._printf_core) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printf5.o(i.__0fprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0fprintf$5) refers to fputc.o(i.fputc) for fputc
+    printf5.o(i.__0printf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0printf$5) refers to fputc.o(i.fputc) for fputc
+    printf5.o(i.__0printf$5) refers to stdout.o(.data) for __stdout
+    printf5.o(i.__0snprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0snprintf$5) refers to printf5.o(i._snputc) for _snputc
+    printf5.o(i.__0sprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0sprintf$5) refers to printf5.o(i._sputc) for _sputc
+    printf5.o(i.__0vfprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0vfprintf$5) refers to fputc.o(i.fputc) for fputc
+    printf5.o(i.__0vprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0vprintf$5) refers to fputc.o(i.fputc) for fputc
+    printf5.o(i.__0vprintf$5) refers to stdout.o(.data) for __stdout
+    printf5.o(i.__0vsnprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0vsnprintf$5) refers to printf5.o(i._snputc) for _snputc
+    printf5.o(i.__0vsprintf$5) refers to printf5.o(i._printf_core) for _printf_core
+    printf5.o(i.__0vsprintf$5) refers to printf5.o(i._sputc) for _sputc
+    printf5.o(i._printf_core) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printf6.o(i.__0fprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0fprintf$6) refers to fputc.o(i.fputc) for fputc
+    printf6.o(i.__0printf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0printf$6) refers to fputc.o(i.fputc) for fputc
+    printf6.o(i.__0printf$6) refers to stdout.o(.data) for __stdout
+    printf6.o(i.__0snprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0snprintf$6) refers to printf6.o(i._snputc) for _snputc
+    printf6.o(i.__0sprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0sprintf$6) refers to printf6.o(i._sputc) for _sputc
+    printf6.o(i.__0vfprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0vfprintf$6) refers to fputc.o(i.fputc) for fputc
+    printf6.o(i.__0vprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0vprintf$6) refers to fputc.o(i.fputc) for fputc
+    printf6.o(i.__0vprintf$6) refers to stdout.o(.data) for __stdout
+    printf6.o(i.__0vsnprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0vsnprintf$6) refers to printf6.o(i._snputc) for _snputc
+    printf6.o(i.__0vsprintf$6) refers to printf6.o(i._printf_core) for _printf_core
+    printf6.o(i.__0vsprintf$6) refers to printf6.o(i._sputc) for _sputc
+    printf6.o(i._printf_core) refers to printf6.o(i._printf_pre_padding) for _printf_pre_padding
+    printf6.o(i._printf_core) refers to printf6.o(i._printf_post_padding) for _printf_post_padding
+    printf6.o(i._printf_core) refers to uidiv.o(.text) for __aeabi_uidivmod
+    printf7.o(i.__0fprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0fprintf$7) refers to fputc.o(i.fputc) for fputc
+    printf7.o(i.__0printf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0printf$7) refers to fputc.o(i.fputc) for fputc
+    printf7.o(i.__0printf$7) refers to stdout.o(.data) for __stdout
+    printf7.o(i.__0snprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0snprintf$7) refers to printf7.o(i._snputc) for _snputc
+    printf7.o(i.__0sprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0sprintf$7) refers to printf7.o(i._sputc) for _sputc
+    printf7.o(i.__0vfprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0vfprintf$7) refers to fputc.o(i.fputc) for fputc
+    printf7.o(i.__0vprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0vprintf$7) refers to fputc.o(i.fputc) for fputc
+    printf7.o(i.__0vprintf$7) refers to stdout.o(.data) for __stdout
+    printf7.o(i.__0vsnprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0vsnprintf$7) refers to printf7.o(i._snputc) for _snputc
+    printf7.o(i.__0vsprintf$7) refers to printf7.o(i._printf_core) for _printf_core
+    printf7.o(i.__0vsprintf$7) refers to printf7.o(i._sputc) for _sputc
+    printf7.o(i._printf_core) refers to printf7.o(i._printf_pre_padding) for _printf_pre_padding
+    printf7.o(i._printf_core) refers to printf7.o(i._printf_post_padding) for _printf_post_padding
+    printf7.o(i._printf_core) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printf8.o(i.__0fprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0fprintf$8) refers to fputc.o(i.fputc) for fputc
+    printf8.o(i.__0printf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0printf$8) refers to fputc.o(i.fputc) for fputc
+    printf8.o(i.__0printf$8) refers to stdout.o(.data) for __stdout
+    printf8.o(i.__0snprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0snprintf$8) refers to printf8.o(i._snputc) for _snputc
+    printf8.o(i.__0sprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0sprintf$8) refers to printf8.o(i._sputc) for _sputc
+    printf8.o(i.__0vfprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0vfprintf$8) refers to fputc.o(i.fputc) for fputc
+    printf8.o(i.__0vprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0vprintf$8) refers to fputc.o(i.fputc) for fputc
+    printf8.o(i.__0vprintf$8) refers to stdout.o(.data) for __stdout
+    printf8.o(i.__0vsnprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0vsnprintf$8) refers to printf8.o(i._snputc) for _snputc
+    printf8.o(i.__0vsprintf$8) refers to printf8.o(i._printf_core) for _printf_core
+    printf8.o(i.__0vsprintf$8) refers to printf8.o(i._sputc) for _sputc
+    printf8.o(i._printf_core) refers to printf8.o(i._printf_pre_padding) for _printf_pre_padding
+    printf8.o(i._printf_core) refers to printf8.o(i._printf_post_padding) for _printf_post_padding
+    printf8.o(i._printf_core) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printfa.o(i.__0fprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0fprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0fprintf) refers to fputc.o(i.fputc) for fputc
+    printfa.o(i.__0printf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0printf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0printf) refers to fputc.o(i.fputc) for fputc
+    printfa.o(i.__0printf) refers to stdout.o(.data) for __stdout
+    printfa.o(i.__0snprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0snprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0snprintf) refers to printfa.o(i._snputc) for _snputc
+    printfa.o(i.__0sprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0sprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0sprintf) refers to printfa.o(i._sputc) for _sputc
+    printfa.o(i.__0vfprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0vfprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0vfprintf) refers to fputc.o(i.fputc) for fputc
+    printfa.o(i.__0vprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0vprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0vprintf) refers to fputc.o(i.fputc) for fputc
+    printfa.o(i.__0vprintf) refers to stdout.o(.data) for __stdout
+    printfa.o(i.__0vsnprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0vsnprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0vsnprintf) refers to printfa.o(i._snputc) for _snputc
+    printfa.o(i.__0vsprintf) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i.__0vsprintf) refers to printfa.o(i._printf_core) for _printf_core
+    printfa.o(i.__0vsprintf) refers to printfa.o(i._sputc) for _sputc
+    printfa.o(i._fp_digits) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i._fp_digits) refers to dmul.o(.text) for __aeabi_dmul
+    printfa.o(i._fp_digits) refers to ddiv.o(.text) for __aeabi_ddiv
+    printfa.o(i._fp_digits) refers to cdrcmple.o(.text) for __aeabi_cdrcmple
+    printfa.o(i._fp_digits) refers to dadd.o(.text) for __aeabi_dadd
+    printfa.o(i._fp_digits) refers to dfixul.o(.text) for __aeabi_d2ulz
+    printfa.o(i._fp_digits) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printfa.o(i._printf_core) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i._printf_core) refers to printfa.o(i._printf_pre_padding) for _printf_pre_padding
+    printfa.o(i._printf_core) refers to uldiv.o(.text) for __aeabi_uldivmod
+    printfa.o(i._printf_core) refers to printfa.o(i._printf_post_padding) for _printf_post_padding
+    printfa.o(i._printf_core) refers to printfa.o(i._fp_digits) for _fp_digits
+    printfa.o(i._printf_core) refers to uidiv.o(.text) for __aeabi_uidivmod
+    printfa.o(i._printf_post_padding) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i._printf_pre_padding) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i._snputc) refers (Special) to iusefp.o(.text) for __I$use$fp
+    printfa.o(i._sputc) refers (Special) to iusefp.o(.text) for __I$use$fp
+    fadd.o(.text) refers (Special) to iusefp.o(.text) for __I$use$fp
+    fadd.o(.text) refers to fepilogue.o(.text) for _float_epilogue
+    fmul.o(.text) refers (Special) to iusefp.o(.text) for __I$use$fp
+    fdiv.o(.text) refers (Special) to iusefp.o(.text) for __I$use$fp
+    fdiv.o(.text) refers to fepilogue.o(.text) for _float_round
+    fscalb.o(.text) refers (Special) to iusefp.o(.text) for __I$use$fp
+    dadd.o(.text) refers (Special) to iusefp.o(.text) for __I$use$fp
+    dadd.o(.text) refers to llshl.o(.text) for __aeabi_llsl
+    dadd.o(.text) refers to llsshr.o(.text) for __aeabi_lasr
+    dadd.o(.text) refers to depilogue.o(.text) for _double_epilogue
+    ddiv.o(.text) refers (Special) to iusefp.o(.text) for __I$use$fp
+    ddiv.o(.text) refers to depilogue.o(.text) for _double_round
+    fflti.o(.text) refers (Special) to iusefp.o(.text) for __I$use$fp
+    fflti.o(.text) refers to fepilogue.o(.text) for _float_epilogue
+    ffltui.o(.text) refers (Special) to iusefp.o(.text) for __I$use$fp
+    ffltui.o(.text) refers to fepilogue.o(.text) for _float_epilogue
+    dflti.o(.text) refers (Special) to iusefp.o(.text) for __I$use$fp
+    dflti.o(.text) refers to depilogue.o(.text) for _double_epilogue
+    f2d.o(.text) refers (Special) to iusefp.o(.text) for __I$use$fp
+    d2f.o(.text) refers (Special) to iusefp.o(.text) for __I$use$fp
+    d2f.o(.text) refers to fepilogue.o(.text) for _float_round
+    cfcmple.o(.text) refers (Special) to iusefp.o(.text) for __I$use$fp
+    cfrcmple.o(.text) refers (Special) to iusefp.o(.text) for __I$use$fp
+    funder.o(i.__mathlib_flt_divzero) refers to fdiv.o(.text) for __aeabi_fdiv
+    funder.o(i.__mathlib_flt_infnan) refers to fscalb.o(.text) for __ARM_scalbnf
+    funder.o(i.__mathlib_flt_infnan2) refers to fadd.o(.text) for __aeabi_fadd
+    funder.o(i.__mathlib_flt_invalid) refers to fdiv.o(.text) for __aeabi_fdiv
+    funder.o(i.__mathlib_flt_overflow) refers to fscalb.o(.text) for __ARM_scalbnf
+    funder.o(i.__mathlib_flt_posinfnan) refers to fmul.o(.text) for __aeabi_fmul
+    funder.o(i.__mathlib_flt_underflow) refers to fscalb.o(.text) for __ARM_scalbnf
+    entry2.o(.ARM.Collect$$$$00000001) refers to entry2.o(.ARM.Collect$$$$00002712) for __lit__00000000
+    entry2.o(.ARM.Collect$$$$00002712) refers to arm_startup_nrf51.o(STACK) for __initial_sp
+    entry2.o(__vectab_stack_and_reset_area) refers to arm_startup_nrf51.o(STACK) for __initial_sp
+    entry2.o(__vectab_stack_and_reset_area) refers to entry.o(.ARM.Collect$$$$00000000) for __main
+    entry5.o(.ARM.Collect$$$$00000004) refers to init.o(.text) for __scatterload
+    entry9a.o(.ARM.Collect$$$$0000000B) refers to main.o(i.main) for main
+    entry9b.o(.ARM.Collect$$$$0000000C) refers to main.o(i.main) for main
+    fputc.o(i.fputc) refers (Special) to iusesemip.o(.text) for __I$use$semihosting$fputc
+    fputc.o(i.fputc) refers (Special) to semi.o(.text) for __semihosting_library_function
+    uldiv.o(.text) refers to llushr.o(.text) for __aeabi_llsr
+    uldiv.o(.text) refers to llshl.o(.text) for __aeabi_llsl
+    errno.o(i.__aeabi_errno_addr) refers to errno.o(.data) for .data
+    errno.o(i.__read_errno) refers to errno.o(.data) for .data
+    errno.o(i.__set_errno) refers to errno.o(.data) for .data
+    depilogue.o(.text) refers to depilogue.o(i.__ARM_clz) for __ARM_clz
+    depilogue.o(.text) refers to llshl.o(.text) for __aeabi_llsl
+    depilogue.o(.text) refers to llushr.o(.text) for __aeabi_llsr
+    dmul.o(.text) refers to depilogue.o(.text) for _double_epilogue
+    dsqrt.o(.text) refers to llushr.o(.text) for __aeabi_llsr
+    dsqrt.o(.text) refers to depilogue.o(.text) for _double_round
+    dfixul.o(.text) refers to llushr.o(.text) for __aeabi_llsr
+    dfixul.o(.text) refers to llshl.o(.text) for __aeabi_llsl
+    init.o(.text) refers to entry5.o(.ARM.Collect$$$$00000004) for __main_after_scatterload
+
+
+==============================================================================
+
+Removing Unused input sections from the image.
+
+    Removing serial.o(.rev16_text), (4 bytes).
+    Removing serial.o(.revsh_text), (4 bytes).
+    Removing serial.o(.emb_text), (30 bytes).
+    Removing serial.o(i.Serial_Init), (88 bytes).
+    Removing serial.o(i.Serial_Printf), (30 bytes).
+    Removing serial.o(i.Serial_SendArray), (26 bytes).
+    Removing serial.o(i.Serial_SendByte), (32 bytes).
+    Removing serial.o(i.Serial_SendNumber), (56 bytes).
+    Removing serial.o(i.Serial_SendString), (24 bytes).
+    Removing serial.o(i.nrf_gpio_cfg), (36 bytes).
+    Removing ntc.o(.rev16_text), (4 bytes).
+    Removing ntc.o(.revsh_text), (4 bytes).
+    Removing ntc.o(.emb_text), (30 bytes).
+    Removing mpu6050.o(.rev16_text), (4 bytes).
+    Removing mpu6050.o(.revsh_text), (4 bytes).
+    Removing mpu6050.o(.emb_text), (30 bytes).
+    Removing hr_spo2_algorithm.o(i.hr_spo2_init), (40 bytes).
+    Removing max30102.o(.rev16_text), (4 bytes).
+    Removing max30102.o(.revsh_text), (4 bytes).
+    Removing max30102.o(.emb_text), (30 bytes).
+    Removing max30102.o(i.MAX30102_Check), (34 bytes).
+    Removing max30102.o(i.MAX30102_ClearFIFO), (28 bytes).
+    Removing max30102.o(i.MAX30102_Reset), (18 bytes).
+    Removing main.o(.rev16_text), (4 bytes).
+    Removing main.o(.revsh_text), (4 bytes).
+    Removing main.o(.emb_text), (30 bytes).
+    Removing main.o(i.assert_nrf_callback), (28 bytes).
+    Removing twi_hw_master.o(.rev16_text), (4 bytes).
+    Removing twi_hw_master.o(.revsh_text), (4 bytes).
+    Removing nrf_delay.o(.rev16_text), (4 bytes).
+    Removing nrf_delay.o(.revsh_text), (4 bytes).
+    Removing pstorage.o(.rev16_text), (4 bytes).
+    Removing pstorage.o(.revsh_text), (4 bytes).
+    Removing pstorage.o(i.app_notify), (44 bytes).
+    Removing pstorage.o(i.app_notify_error_state_transit), (32 bytes).
+    Removing pstorage.o(i.clear_operation_execute), (260 bytes).
+    Removing pstorage.o(i.clear_post_processing_run), (36 bytes).
+    Removing pstorage.o(i.cmd_process), (56 bytes).
+    Removing pstorage.o(i.cmd_queue_element_init), (32 bytes).
+    Removing pstorage.o(i.cmd_queue_enqueue), (76 bytes).
+    Removing pstorage.o(i.command_end_procedure_run), (60 bytes).
+    Removing pstorage.o(i.data_page_erase_state_run), (84 bytes).
+    Removing pstorage.o(i.data_to_swap_write_state_run), (40 bytes).
+    Removing pstorage.o(i.flash_api_err_code_process), (32 bytes).
+    Removing pstorage.o(i.flash_operation_success_run), (128 bytes).
+    Removing pstorage.o(i.flash_page_erase), (10 bytes).
+    Removing pstorage.o(i.flash_write), (10 bytes).
+    Removing pstorage.o(i.head_restore_state_run), (120 bytes).
+    Removing pstorage.o(i.is_page_erase_required), (68 bytes).
+    Removing pstorage.o(i.is_word_aligned), (12 bytes).
+    Removing pstorage.o(i.main_state_err_busy_process), (24 bytes).
+    Removing pstorage.o(i.pstorage_access_status_get), (40 bytes).
+    Removing pstorage.o(i.pstorage_block_identifier_get), (84 bytes).
+    Removing pstorage.o(i.pstorage_clear), (164 bytes).
+    Removing pstorage.o(i.pstorage_flash_page_end), (36 bytes).
+    Removing pstorage.o(i.pstorage_flash_page_size), (10 bytes).
+    Removing pstorage.o(i.pstorage_init), (76 bytes).
+    Removing pstorage.o(i.pstorage_load), (168 bytes).
+    Removing pstorage.o(i.pstorage_register), (188 bytes).
+    Removing pstorage.o(i.pstorage_store), (144 bytes).
+    Removing pstorage.o(i.pstorage_sys_event_handler), (76 bytes).
+    Removing pstorage.o(i.pstorage_update), (144 bytes).
+    Removing pstorage.o(i.sm_state_change), (72 bytes).
+    Removing pstorage.o(i.state_data_erase_swap_entry_run), (100 bytes).
+    Removing pstorage.o(i.state_erase_data_page_entry_run), (16 bytes).
+    Removing pstorage.o(i.state_restore_head_entry_run), (40 bytes).
+    Removing pstorage.o(i.state_restore_tail_entry_run), (76 bytes).
+    Removing pstorage.o(i.state_swap_erase_entry_run), (32 bytes).
+    Removing pstorage.o(i.state_write_data_swap_entry_run), (48 bytes).
+    Removing pstorage.o(i.store_cmd_flash_write_execute), (92 bytes).
+    Removing pstorage.o(i.swap_erase_state_run), (28 bytes).
+    Removing pstorage.o(i.swap_sub_state_err_busy_process), (24 bytes).
+    Removing pstorage.o(i.swap_sub_state_state_change), (20 bytes).
+    Removing pstorage.o(i.tail_restore_state_run), (28 bytes).
+    Removing pstorage.o(.bss), (216 bytes).
+    Removing pstorage.o(.constdata), (40 bytes).
+    Removing pstorage.o(.data), (36 bytes).
+    Removing ble_nus.o(i.ble_nus_string_send), (84 bytes).
+    Removing ble_srv_common.o(i.ble_srv_ascii_to_utf8), (18 bytes).
+    Removing ble_srv_common.o(i.ble_srv_report_ref_encode), (12 bytes).
+    Removing ble_srv_common.o(i.characteristic_add), (400 bytes).
+    Removing ble_srv_common.o(i.descriptor_add), (176 bytes).
+    Removing ble_srv_common.o(i.set_security_req), (46 bytes).
+    Removing ble_conn_params.o(i.ble_conn_params_change_conn_params), (80 bytes).
+    Removing ble_conn_params.o(i.ble_conn_params_init), (84 bytes).
+    Removing ble_conn_params.o(i.ble_conn_params_on_ble_evt), (144 bytes).
+    Removing ble_conn_params.o(i.ble_conn_params_stop), (16 bytes).
+    Removing ble_conn_params.o(i.conn_params_negotiation), (104 bytes).
+    Removing ble_conn_params.o(i.is_conn_params_ok), (28 bytes).
+    Removing ble_conn_params.o(i.update_timeout_handler), (100 bytes).
+    Removing ble_conn_params.o(.bss), (32 bytes).
+    Removing ble_conn_params.o(.bss), (28 bytes).
+    Removing ble_conn_params.o(.constdata), (4 bytes).
+    Removing ble_conn_params.o(.data), (20 bytes).
+    Removing ble_advertising.o(.rev16_text), (4 bytes).
+    Removing ble_advertising.o(.revsh_text), (4 bytes).
+    Removing ble_advertising.o(i.ble_advertising_init), (292 bytes).
+    Removing ble_advertising.o(i.ble_advertising_on_ble_evt), (116 bytes).
+    Removing ble_advertising.o(i.ble_advertising_on_sys_evt), (48 bytes).
+    Removing ble_advertising.o(i.ble_advertising_peer_addr_reply), (48 bytes).
+    Removing ble_advertising.o(i.ble_advertising_peer_address_clear), (16 bytes).
+    Removing ble_advertising.o(i.ble_advertising_restart_without_whitelist), (64 bytes).
+    Removing ble_advertising.o(i.ble_advertising_start), (480 bytes).
+    Removing ble_advertising.o(i.ble_advertising_whitelist_reply), (84 bytes).
+    Removing ble_advertising.o(i.peer_address_exists), (22 bytes).
+    Removing ble_advertising.o(i.whitelist_has_entries), (16 bytes).
+    Removing ble_advertising.o(.bss), (259 bytes).
+    Removing ble_advertising.o(.data), (31 bytes).
+    Removing softdevice_handler.o(.rev16_text), (4 bytes).
+    Removing softdevice_handler.o(.revsh_text), (4 bytes).
+    Removing softdevice_handler.o(i.softdevice_handler_isEnabled), (12 bytes).
+    Removing softdevice_handler.o(i.softdevice_handler_sd_disable), (24 bytes).
+    Removing softdevice_handler.o(i.softdevice_sys_evt_handler_set), (20 bytes).
+    Removing app_timer.o(.rev16_text), (4 bytes).
+    Removing app_timer.o(.revsh_text), (4 bytes).
+    Removing app_timer.o(i.app_timer_cnt_diff_compute), (12 bytes).
+    Removing app_timer.o(i.app_timer_cnt_get), (16 bytes).
+    Removing app_timer.o(i.app_timer_stop_all), (72 bytes).
+    Removing app_error.o(.rev16_text), (4 bytes).
+    Removing app_error.o(.revsh_text), (4 bytes).
+    Removing app_error.o(i.app_error_handler), (28 bytes).
+    Removing app_util_platform.o(.rev16_text), (4 bytes).
+    Removing app_util_platform.o(.revsh_text), (4 bytes).
+    Removing app_util_platform.o(i.critical_region_enter), (16 bytes).
+    Removing app_util_platform.o(i.critical_region_exit), (20 bytes).
+    Removing app_util_platform.o(.data), (4 bytes).
+    Removing arm_startup_nrf51.o(HEAP), (2048 bytes).
+    Removing system_nrf51.o(.rev16_text), (4 bytes).
+    Removing system_nrf51.o(.revsh_text), (4 bytes).
+    Removing system_nrf51.o(i.SystemCoreClockUpdate), (16 bytes).
+    Removing cdcmple.o(.text), (40 bytes).
+    Removing ble_srv_common.o(i.__ARM_common_switch8), (26 bytes).
+
+132 unused section(s) (total 9030 bytes) removed from the image.
+
+==============================================================================
+
+Image Symbol Table
+
+    Local Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    ../clib/microlib/division.c              0x00000000   Number         0  uldiv.o ABSOLUTE
+    ../clib/microlib/division.c              0x00000000   Number         0  idiv.o ABSOLUTE
+    ../clib/microlib/division.c              0x00000000   Number         0  uidiv.o ABSOLUTE
+    ../clib/microlib/errno.c                 0x00000000   Number         0  errno.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry8a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry9b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry7a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry9a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry7b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry2.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry8b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry10a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry5.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry12b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry12a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry11b.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry11a.o ABSOLUTE
+    ../clib/microlib/init/entry.s            0x00000000   Number         0  entry10b.o ABSOLUTE
+    ../clib/microlib/longlong.c              0x00000000   Number         0  llshl.o ABSOLUTE
+    ../clib/microlib/longlong.c              0x00000000   Number         0  llushr.o ABSOLUTE
+    ../clib/microlib/longlong.c              0x00000000   Number         0  llsshr.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf1.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printfb.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf0.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf5.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printfa.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf6.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf7.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf8.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf4.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf3.o ABSOLUTE
+    ../clib/microlib/printf/printf.c         0x00000000   Number         0  printf2.o ABSOLUTE
+    ../clib/microlib/printf/stubs.s          0x00000000   Number         0  stubs.o ABSOLUTE
+    ../clib/microlib/stdio/fputc.c           0x00000000   Number         0  fputc.o ABSOLUTE
+    ../clib/microlib/stdio/semi.s            0x00000000   Number         0  semi.o ABSOLUTE
+    ../clib/microlib/stdio/streams.c         0x00000000   Number         0  stdout.o ABSOLUTE
+    ../clib/microlib/string/memcpy.c         0x00000000   Number         0  memcpya.o ABSOLUTE
+    ../clib/microlib/string/memcpy.c         0x00000000   Number         0  memcpyb.o ABSOLUTE
+    ../clib/microlib/string/memset.c         0x00000000   Number         0  memseta.o ABSOLUTE
+    ../clib/microlib/string/strlen.c         0x00000000   Number         0  strlen.o ABSOLUTE
+    ../clib/microlib/stubs.s                 0x00000000   Number         0  iusefp.o ABSOLUTE
+    ../clib/microlib/stubs.s                 0x00000000   Number         0  iusesemip.o ABSOLUTE
+    ../fplib/microlib/d2f.c                  0x00000000   Number         0  d2f.o ABSOLUTE
+    ../fplib/microlib/f2d.c                  0x00000000   Number         0  f2d.o ABSOLUTE
+    ../fplib/microlib/fpadd.c                0x00000000   Number         0  fadd.o ABSOLUTE
+    ../fplib/microlib/fpadd.c                0x00000000   Number         0  dadd.o ABSOLUTE
+    ../fplib/microlib/fpdiv.c                0x00000000   Number         0  fdiv.o ABSOLUTE
+    ../fplib/microlib/fpdiv.c                0x00000000   Number         0  ddiv.o ABSOLUTE
+    ../fplib/microlib/fpepilogue.c           0x00000000   Number         0  fepilogue.o ABSOLUTE
+    ../fplib/microlib/fpepilogue.c           0x00000000   Number         0  depilogue.o ABSOLUTE
+    ../fplib/microlib/fpfix.c                0x00000000   Number         0  dfixul.o ABSOLUTE
+    ../fplib/microlib/fpflt.c                0x00000000   Number         0  dflti.o ABSOLUTE
+    ../fplib/microlib/fpflt.c                0x00000000   Number         0  ffltui.o ABSOLUTE
+    ../fplib/microlib/fpflt.c                0x00000000   Number         0  fflti.o ABSOLUTE
+    ../fplib/microlib/fpmul.c                0x00000000   Number         0  dmul.o ABSOLUTE
+    ../fplib/microlib/fpmul.c                0x00000000   Number         0  fmul.o ABSOLUTE
+    ../fplib/microlib/fpscalb.c              0x00000000   Number         0  fscalb.o ABSOLUTE
+    ../fplib/microlib/fpsqrt.c               0x00000000   Number         0  dsqrt.o ABSOLUTE
+    ../mathlib/funder.c                      0x00000000   Number         0  funder.o ABSOLUTE
+    ../mathlib/logf.c                        0x00000000   Number         0  logf.o ABSOLUTE
+    ../mathlib/logf.c                        0x00000000   Number         0  logf_x.o ABSOLUTE
+    ../mathlib/sqrt.c                        0x00000000   Number         0  sqrt.o ABSOLUTE
+    ../mathlib/sqrt.c                        0x00000000   Number         0  sqrt_x.o ABSOLUTE
+    ..\\components\\ble\\ble_advertising\\ble_advertising.c 0x00000000   Number         0  ble_advertising.o ABSOLUTE
+    ..\\components\\drivers_nrf\\delay\\nrf_delay.c 0x00000000   Number         0  nrf_delay.o ABSOLUTE
+    ..\\components\\drivers_nrf\\pstorage\\pstorage.c 0x00000000   Number         0  pstorage.o ABSOLUTE
+    ..\\components\\drivers_nrf\\twi_master\\deprecated\\twi_hw_master.c 0x00000000   Number         0  twi_hw_master.o ABSOLUTE
+    ..\\components\\libraries\\timer\\app_timer.c 0x00000000   Number         0  app_timer.o ABSOLUTE
+    ..\\components\\libraries\\util\\app_error.c 0x00000000   Number         0  app_error.o ABSOLUTE
+    ..\\components\\libraries\\util\\app_util_platform.c 0x00000000   Number         0  app_util_platform.o ABSOLUTE
+    ..\\components\\softdevice\\common\\softdevice_handler\\softdevice_handler.c 0x00000000   Number         0  softdevice_handler.o ABSOLUTE
+    ..\components\ble\ble_advertising\ble_advertising.c 0x00000000   Number         0  ble_advertising.o ABSOLUTE
+    ..\components\ble\ble_services\ble_nus\ble_nus.c 0x00000000   Number         0  ble_nus.o ABSOLUTE
+    ..\components\ble\common\ble_advdata.c   0x00000000   Number         0  ble_advdata.o ABSOLUTE
+    ..\components\ble\common\ble_conn_params.c 0x00000000   Number         0  ble_conn_params.o ABSOLUTE
+    ..\components\ble\common\ble_srv_common.c 0x00000000   Number         0  ble_srv_common.o ABSOLUTE
+    ..\components\drivers_nrf\delay\nrf_delay.c 0x00000000   Number         0  nrf_delay.o ABSOLUTE
+    ..\components\drivers_nrf\pstorage\pstorage.c 0x00000000   Number         0  pstorage.o ABSOLUTE
+    ..\components\drivers_nrf\twi_master\deprecated\twi_hw_master.c 0x00000000   Number         0  twi_hw_master.o ABSOLUTE
+    ..\components\libraries\timer\app_timer.c 0x00000000   Number         0  app_timer.o ABSOLUTE
+    ..\components\libraries\util\app_error.c 0x00000000   Number         0  app_error.o ABSOLUTE
+    ..\components\libraries\util\app_util_platform.c 0x00000000   Number         0  app_util_platform.o ABSOLUTE
+    ..\components\softdevice\common\softdevice_handler\softdevice_handler.c 0x00000000   Number         0  softdevice_handler.o ABSOLUTE
+    MAX30102.c                               0x00000000   Number         0  max30102.o ABSOLUTE
+    MAX30102.c                               0x00000000   Number         0  max30102.o ABSOLUTE
+    MPU6050.c                                0x00000000   Number         0  mpu6050.o ABSOLUTE
+    MPU6050.c                                0x00000000   Number         0  mpu6050.o ABSOLUTE
+    NTC.c                                    0x00000000   Number         0  ntc.o ABSOLUTE
+    NTC.c                                    0x00000000   Number         0  ntc.o ABSOLUTE
+    RTE/Device/nRF51822_xxAA/arm_startup_nrf51.s 0x00000000   Number         0  arm_startup_nrf51.o ABSOLUTE
+    RTE/Device/nRF51822_xxAA/system_nrf51.c  0x00000000   Number         0  system_nrf51.o ABSOLUTE
+    RTE\Device\nRF51822_xxAA\system_nrf51.c  0x00000000   Number         0  system_nrf51.o ABSOLUTE
+    Serial.c                                 0x00000000   Number         0  serial.o ABSOLUTE
+    Serial.c                                 0x00000000   Number         0  serial.o ABSOLUTE
+    cdcmple.s                                0x00000000   Number         0  cdcmple.o ABSOLUTE
+    cdrcmple.s                               0x00000000   Number         0  cdrcmple.o ABSOLUTE
+    cfcmple.s                                0x00000000   Number         0  cfcmple.o ABSOLUTE
+    cfrcmple.s                               0x00000000   Number         0  cfrcmple.o ABSOLUTE
+    dc.s                                     0x00000000   Number         0  dc.o ABSOLUTE
+    handlers.s                               0x00000000   Number         0  handlers.o ABSOLUTE
+    hr_spo2_algorithm.c                      0x00000000   Number         0  hr_spo2_algorithm.o ABSOLUTE
+    init.s                                   0x00000000   Number         0  init.o ABSOLUTE
+    main.c                                   0x00000000   Number         0  main.o ABSOLUTE
+    main.c                                   0x00000000   Number         0  main.o ABSOLUTE
+    RESET                                    0x00018000   Section      192  arm_startup_nrf51.o(RESET)
+    .ARM.Collect$$$$00000000                 0x000180c0   Section        0  entry.o(.ARM.Collect$$$$00000000)
+    .ARM.Collect$$$$00000001                 0x000180c0   Section        4  entry2.o(.ARM.Collect$$$$00000001)
+    .ARM.Collect$$$$00000004                 0x000180c4   Section        4  entry5.o(.ARM.Collect$$$$00000004)
+    .ARM.Collect$$$$00000008                 0x000180c8   Section        0  entry7b.o(.ARM.Collect$$$$00000008)
+    .ARM.Collect$$$$0000000A                 0x000180c8   Section        0  entry8b.o(.ARM.Collect$$$$0000000A)
+    .ARM.Collect$$$$0000000B                 0x000180c8   Section        8  entry9a.o(.ARM.Collect$$$$0000000B)
+    .ARM.Collect$$$$0000000E                 0x000180d0   Section        4  entry12b.o(.ARM.Collect$$$$0000000E)
+    .ARM.Collect$$$$0000000F                 0x000180d4   Section        0  entry10a.o(.ARM.Collect$$$$0000000F)
+    .ARM.Collect$$$$00000011                 0x000180d4   Section        0  entry11a.o(.ARM.Collect$$$$00000011)
+    .ARM.Collect$$$$00002712                 0x000180d4   Section        4  entry2.o(.ARM.Collect$$$$00002712)
+    __lit__00000000                          0x000180d4   Data           4  entry2.o(.ARM.Collect$$$$00002712)
+    .emb_text                                0x000180d8   Section       30  twi_hw_master.o(.emb_text)
+    .emb_text                                0x000180f8   Section       30  nrf_delay.o(.emb_text)
+    .emb_text                                0x00018118   Section       30  app_timer.o(.emb_text)
+    .text                                    0x00018138   Section       56  arm_startup_nrf51.o(.text)
+    .text                                    0x00018170   Section        0  uidiv.o(.text)
+    .text                                    0x0001819c   Section        0  memcpya.o(.text)
+    .text                                    0x000181c0   Section        0  memseta.o(.text)
+    .text                                    0x000181e4   Section        0  strlen.o(.text)
+    .text                                    0x000181f2   Section        0  fadd.o(.text)
+    .text                                    0x000182a4   Section        0  fmul.o(.text)
+    .text                                    0x0001831e   Section        0  fdiv.o(.text)
+    .text                                    0x0001839a   Section        0  fscalb.o(.text)
+    .text                                    0x000183b4   Section        0  dadd.o(.text)
+    .text                                    0x0001851c   Section        0  ddiv.o(.text)
+    .text                                    0x0001860c   Section        0  fflti.o(.text)
+    .text                                    0x00018622   Section        0  ffltui.o(.text)
+    .text                                    0x00018630   Section        0  dflti.o(.text)
+    .text                                    0x00018658   Section        0  f2d.o(.text)
+    .text                                    0x00018680   Section        0  d2f.o(.text)
+    .text                                    0x000186b8   Section       20  cfcmple.o(.text)
+    .text                                    0x000186cc   Section       20  cfrcmple.o(.text)
+    .text                                    0x000186e0   Section        0  uldiv.o(.text)
+    .text                                    0x00018740   Section        0  llshl.o(.text)
+    .text                                    0x00018760   Section        0  llsshr.o(.text)
+    .text                                    0x00018786   Section        0  fepilogue.o(.text)
+    .text                                    0x00018786   Section        0  iusefp.o(.text)
+    .text                                    0x00018808   Section        0  depilogue.o(.text)
+    .text                                    0x000188c8   Section        0  dmul.o(.text)
+    .text                                    0x00018998   Section        0  dsqrt.o(.text)
+    .text                                    0x00018a3c   Section        0  dfixul.o(.text)
+    .text                                    0x00018a7c   Section       40  cdrcmple.o(.text)
+    .text                                    0x00018aa4   Section       36  init.o(.text)
+    .text                                    0x00018ac8   Section        0  llushr.o(.text)
+    i.MAX30102_Init                          0x00018aea   Section        0  max30102.o(i.MAX30102_Init)
+    i.MAX30102_IsFIFOReady                   0x00018b2e   Section        0  max30102.o(i.MAX30102_IsFIFOReady)
+    i.MAX30102_ReadFIFO                      0x00018b5c   Section        0  max30102.o(i.MAX30102_ReadFIFO)
+    i.MAX30102_ReadReg                       0x00018bc6   Section        0  max30102.o(i.MAX30102_ReadReg)
+    i.MAX30102_StartSensor                   0x00018bd8   Section        0  max30102.o(i.MAX30102_StartSensor)
+    i.MAX30102_StopSensor                    0x00018c1c   Section        0  max30102.o(i.MAX30102_StopSensor)
+    i.MPU6050_Init                           0x00018c38   Section        0  mpu6050.o(i.MPU6050_Init)
+    i.MPU6050_ProcessData                    0x00018cc0   Section        0  mpu6050.o(i.MPU6050_ProcessData)
+    i.MPU6050_Read                           0x00018e44   Section        0  mpu6050.o(i.MPU6050_Read)
+    i.MPU6050_ReadConfig                     0x00018e98   Section        0  mpu6050.o(i.MPU6050_ReadConfig)
+    i.MPU6050_ResetSlidingWindow             0x00018eb4   Section        0  mpu6050.o(i.MPU6050_ResetSlidingWindow)
+    i.MPU6050_UpdateSlidingWindow            0x00018ee8   Section        0  mpu6050.o(i.MPU6050_UpdateSlidingWindow)
+    i.NTC_CalculateTemperature               0x00018fc4   Section        0  ntc.o(i.NTC_CalculateTemperature)
+    NTC_CalculateTemperature                 0x00018fc5   Thumb Code    64  ntc.o(i.NTC_CalculateTemperature)
+    i.NTC_Read                               0x00019020   Section        0  ntc.o(i.NTC_Read)
+    i.RTC1_IRQHandler                        0x000190b8   Section        0  app_timer.o(i.RTC1_IRQHandler)
+    i.SWI0_IRQHandler                        0x000190d8   Section        0  app_timer.o(i.SWI0_IRQHandler)
+    i.SWI2_IRQHandler                        0x000190e0   Section        0  softdevice_handler.o(i.SWI2_IRQHandler)
+    i.SystemInit                             0x00019104   Section        0  system_nrf51.o(i.SystemInit)
+    i.__0snprintf                            0x00019114   Section        0  printfa.o(i.__0snprintf)
+    i.__ARM_clz                              0x0001914c   Section        0  depilogue.o(i.__ARM_clz)
+    i.__NVIC_ClearPendingIRQ                 0x0001917c   Section        0  app_timer.o(i.__NVIC_ClearPendingIRQ)
+    __NVIC_ClearPendingIRQ                   0x0001917d   Thumb Code    18  app_timer.o(i.__NVIC_ClearPendingIRQ)
+    i.__NVIC_EnableIRQ                       0x00019194   Section        0  app_timer.o(i.__NVIC_EnableIRQ)
+    __NVIC_EnableIRQ                         0x00019195   Thumb Code    18  app_timer.o(i.__NVIC_EnableIRQ)
+    i.__NVIC_SetPendingIRQ                   0x000191ac   Section        0  app_timer.o(i.__NVIC_SetPendingIRQ)
+    __NVIC_SetPendingIRQ                     0x000191ad   Thumb Code    18  app_timer.o(i.__NVIC_SetPendingIRQ)
+    i.__NVIC_SetPriority                     0x000191c4   Section        0  app_timer.o(i.__NVIC_SetPriority)
+    __NVIC_SetPriority                       0x000191c5   Thumb Code    60  app_timer.o(i.__NVIC_SetPriority)
+    i.__mathlib_flt_divzero                  0x00019208   Section        0  funder.o(i.__mathlib_flt_divzero)
+    i.__mathlib_flt_infnan                   0x00019216   Section        0  funder.o(i.__mathlib_flt_infnan)
+    i.__mathlib_flt_invalid                  0x00019220   Section        0  funder.o(i.__mathlib_flt_invalid)
+    i.__scatterload_copy                     0x0001922c   Section       14  handlers.o(i.__scatterload_copy)
+    i.__scatterload_null                     0x0001923a   Section        2  handlers.o(i.__scatterload_null)
+    i.__scatterload_zeroinit                 0x0001923c   Section       14  handlers.o(i.__scatterload_zeroinit)
+    i.__set_errno                            0x0001924c   Section        0  errno.o(i.__set_errno)
+    i._fp_digits                             0x00019258   Section        0  printfa.o(i._fp_digits)
+    _fp_digits                               0x00019259   Thumb Code   344  printfa.o(i._fp_digits)
+    i._printf_core                           0x000193cc   Section        0  printfa.o(i._printf_core)
+    _printf_core                             0x000193cd   Thumb Code  1760  printfa.o(i._printf_core)
+    i._printf_post_padding                   0x00019abc   Section        0  printfa.o(i._printf_post_padding)
+    _printf_post_padding                     0x00019abd   Thumb Code    32  printfa.o(i._printf_post_padding)
+    i._printf_pre_padding                    0x00019adc   Section        0  printfa.o(i._printf_pre_padding)
+    _printf_pre_padding                      0x00019add   Thumb Code    44  printfa.o(i._printf_pre_padding)
+    i._snputc                                0x00019b08   Section        0  printfa.o(i._snputc)
+    _snputc                                  0x00019b09   Thumb Code    22  printfa.o(i._snputc)
+    i.add_hr_history                         0x00019b20   Section        0  hr_spo2_algorithm.o(i.add_hr_history)
+    add_hr_history                           0x00019b21   Thumb Code    60  hr_spo2_algorithm.o(i.add_hr_history)
+    i.add_spo2_history                       0x00019b60   Section        0  hr_spo2_algorithm.o(i.add_spo2_history)
+    add_spo2_history                         0x00019b61   Thumb Code    60  hr_spo2_algorithm.o(i.add_spo2_history)
+    i.adv_data_encode                        0x00019ba4   Section        0  ble_advdata.o(i.adv_data_encode)
+    i.advertising_start                      0x00019dbc   Section        0  main.o(i.advertising_start)
+    i.app_error_handler                      0x00019e08   Section        0  main.o(i.app_error_handler)
+    i.app_timer_create                       0x00019e30   Section        0  app_timer.o(i.app_timer_create)
+    i.app_timer_init                         0x00019e60   Section        0  app_timer.o(i.app_timer_init)
+    i.app_timer_start                        0x00019ee8   Section        0  app_timer.o(i.app_timer_start)
+    i.app_timer_stop                         0x00019f64   Section        0  app_timer.o(i.app_timer_stop)
+    i.ble_advdata_set                        0x00019fb8   Section        0  ble_advdata.o(i.ble_advdata_set)
+    i.ble_device_addr_encode                 0x0001a020   Section        0  ble_advdata.o(i.ble_device_addr_encode)
+    ble_device_addr_encode                   0x0001a021   Thumb Code    94  ble_advdata.o(i.ble_device_addr_encode)
+    i.ble_evt_dispatch                       0x0001a080   Section        0  main.o(i.ble_evt_dispatch)
+    ble_evt_dispatch                         0x0001a081   Thumb Code    20  main.o(i.ble_evt_dispatch)
+    i.ble_nus_init                           0x0001a098   Section        0  ble_nus.o(i.ble_nus_init)
+    i.ble_nus_on_ble_evt                     0x0001a100   Section        0  ble_nus.o(i.ble_nus_on_ble_evt)
+    i.ble_send_str                           0x0001a158   Section        0  main.o(i.ble_send_str)
+    ble_send_str                             0x0001a159   Thumb Code   160  main.o(i.ble_send_str)
+    i.ble_stack_init                         0x0001a228   Section        0  main.o(i.ble_stack_init)
+    ble_stack_init                           0x0001a229   Thumb Code    80  main.o(i.ble_stack_init)
+    i.compare_reg_update                     0x0001a2a0   Section        0  app_timer.o(i.compare_reg_update)
+    compare_reg_update                       0x0001a2a1   Thumb Code   140  app_timer.o(i.compare_reg_update)
+    i.conn_int_encode                        0x0001a33c   Section        0  ble_advdata.o(i.conn_int_encode)
+    conn_int_encode                          0x0001a33d   Thumb Code   130  ble_advdata.o(i.conn_int_encode)
+    i.detect_signal                          0x0001a3c4   Section        0  hr_spo2_algorithm.o(i.detect_signal)
+    detect_signal                            0x0001a3c5   Thumb Code   278  hr_spo2_algorithm.o(i.detect_signal)
+    i.elapsed_ticks_acquire                  0x0001a4e4   Section        0  app_timer.o(i.elapsed_ticks_acquire)
+    elapsed_ticks_acquire                    0x0001a4e5   Thumb Code    58  app_timer.o(i.elapsed_ticks_acquire)
+    i.gap_params_init                        0x0001a524   Section        0  main.o(i.gap_params_init)
+    gap_params_init                          0x0001a525   Thumb Code    80  main.o(i.gap_params_init)
+    i.hr_spo2_process                        0x0001a5a0   Section        0  hr_spo2_algorithm.o(i.hr_spo2_process)
+    i.intern_softdevice_events_execute       0x0001a848   Section        0  softdevice_handler.o(i.intern_softdevice_events_execute)
+    i.le_role_encode                         0x0001a8c8   Section        0  ble_advdata.o(i.le_role_encode)
+    le_role_encode                           0x0001a8c9   Thumb Code    84  ble_advdata.o(i.le_role_encode)
+    i.list_deletions_handler                 0x0001a91c   Section        0  app_timer.o(i.list_deletions_handler)
+    list_deletions_handler                   0x0001a91d   Thumb Code   180  app_timer.o(i.list_deletions_handler)
+    i.list_insertions_handler                0x0001a9d8   Section        0  app_timer.o(i.list_insertions_handler)
+    list_insertions_handler                  0x0001a9d9   Thumb Code   202  app_timer.o(i.list_insertions_handler)
+    i.logf                                   0x0001aaac   Section        0  logf.o(i.logf)
+    i.main                                   0x0001ac28   Section        0  main.o(i.main)
+    i.manuf_specific_data_encode             0x0001af64   Section        0  ble_advdata.o(i.manuf_specific_data_encode)
+    manuf_specific_data_encode               0x0001af65   Thumb Code   104  ble_advdata.o(i.manuf_specific_data_encode)
+    i.max30102_register_read                 0x0001afcc   Section        0  max30102.o(i.max30102_register_read)
+    max30102_register_read                   0x0001afcd   Thumb Code    34  max30102.o(i.max30102_register_read)
+    i.max30102_register_write                0x0001afee   Section        0  max30102.o(i.max30102_register_write)
+    max30102_register_write                  0x0001afef   Thumb Code    22  max30102.o(i.max30102_register_write)
+    i.moving_avg                             0x0001b004   Section        0  hr_spo2_algorithm.o(i.moving_avg)
+    moving_avg                               0x0001b005   Thumb Code    84  hr_spo2_algorithm.o(i.moving_avg)
+    i.mpu6050_register_read                  0x0001b058   Section        0  mpu6050.o(i.mpu6050_register_read)
+    mpu6050_register_read                    0x0001b059   Thumb Code    36  mpu6050.o(i.mpu6050_register_read)
+    i.mpu6050_register_write                 0x0001b07c   Section        0  mpu6050.o(i.mpu6050_register_write)
+    mpu6050_register_write                   0x0001b07d   Thumb Code    22  mpu6050.o(i.mpu6050_register_write)
+    i.name_encode                            0x0001b092   Section        0  ble_advdata.o(i.name_encode)
+    name_encode                              0x0001b093   Thumb Code   158  ble_advdata.o(i.name_encode)
+    i.nrf_delay_ms                           0x0001b130   Section        0  nrf_delay.o(i.nrf_delay_ms)
+    i.nrf_uart_event_check                   0x0001b14c   Section        0  main.o(i.nrf_uart_event_check)
+    nrf_uart_event_check                     0x0001b14d   Thumb Code    10  main.o(i.nrf_uart_event_check)
+    i.nus_data_handler                       0x0001b158   Section        0  main.o(i.nus_data_handler)
+    nus_data_handler                         0x0001b159   Thumb Code    58  main.o(i.nus_data_handler)
+    i.on_ble_evt                             0x0001b1a8   Section        0  main.o(i.on_ble_evt)
+    on_ble_evt                               0x0001b1a9   Thumb Code   128  main.o(i.on_ble_evt)
+    i.read_and_send_sensors                  0x0001b278   Section        0  main.o(i.read_and_send_sensors)
+    read_and_send_sensors                    0x0001b279   Thumb Code   640  main.o(i.read_and_send_sensors)
+    i.rtc1_stop                              0x0001b608   Section        0  app_timer.o(i.rtc1_stop)
+    rtc1_stop                                0x0001b609   Thumb Code    58  app_timer.o(i.rtc1_stop)
+    i.rx_char_add                            0x0001b654   Section        0  ble_nus.o(i.rx_char_add)
+    rx_char_add                              0x0001b655   Thumb Code   158  ble_nus.o(i.rx_char_add)
+    i.sensor_timer_handler                   0x0001b6f4   Section        0  main.o(i.sensor_timer_handler)
+    sensor_timer_handler                     0x0001b6f5   Thumb Code    24  main.o(i.sensor_timer_handler)
+    i.sensors_init                           0x0001b718   Section        0  main.o(i.sensors_init)
+    sensors_init                             0x0001b719   Thumb Code   192  main.o(i.sensors_init)
+    i.service_data_encode                    0x0001b8cc   Section        0  ble_advdata.o(i.service_data_encode)
+    service_data_encode                      0x0001b8cd   Thumb Code   142  ble_advdata.o(i.service_data_encode)
+    i.softdevice_assertion_handler           0x0001b95a   Section        0  softdevice_handler.o(i.softdevice_assertion_handler)
+    i.softdevice_ble_evt_handler_set         0x0001b968   Section        0  softdevice_handler.o(i.softdevice_ble_evt_handler_set)
+    i.softdevice_handler_init                0x0001b97c   Section        0  softdevice_handler.o(i.softdevice_handler_init)
+    i.sqrt                                   0x0001b9ac   Section        0  sqrt.o(i.sqrt)
+    i.timer_list_handler                     0x0001b9f4   Section        0  app_timer.o(i.timer_list_handler)
+    timer_list_handler                       0x0001b9f5   Thumb Code   128  app_timer.o(i.timer_list_handler)
+    i.timer_list_insert                      0x0001ba78   Section        0  app_timer.o(i.timer_list_insert)
+    timer_list_insert                        0x0001ba79   Thumb Code    60  app_timer.o(i.timer_list_insert)
+    i.timer_timeouts_check                   0x0001bab8   Section        0  app_timer.o(i.timer_timeouts_check)
+    timer_timeouts_check                     0x0001bab9   Thumb Code   124  app_timer.o(i.timer_timeouts_check)
+    i.twi_master_clear_bus                   0x0001bb3c   Section        0  twi_hw_master.o(i.twi_master_clear_bus)
+    twi_master_clear_bus                     0x0001bb3d   Thumb Code   120  twi_hw_master.o(i.twi_master_clear_bus)
+    i.twi_master_init                        0x0001bbc4   Section        0  twi_hw_master.o(i.twi_master_init)
+    i.twi_master_read                        0x0001bc1c   Section        0  twi_hw_master.o(i.twi_master_read)
+    twi_master_read                          0x0001bc1d   Thumb Code   174  twi_hw_master.o(i.twi_master_read)
+    i.twi_master_transfer                    0x0001bce0   Section        0  twi_hw_master.o(i.twi_master_transfer)
+    i.twi_master_write                       0x0001bd20   Section        0  twi_hw_master.o(i.twi_master_write)
+    twi_master_write                         0x0001bd21   Thumb Code   138  twi_hw_master.o(i.twi_master_write)
+    i.tx_char_add                            0x0001bdc0   Section        0  ble_nus.o(i.tx_char_add)
+    tx_char_add                              0x0001bdc1   Thumb Code   128  ble_nus.o(i.tx_char_add)
+    i.uart_send_hex                          0x0001be40   Section        0  main.o(i.uart_send_hex)
+    uart_send_hex                            0x0001be41   Thumb Code   106  main.o(i.uart_send_hex)
+    i.uart_send_str                          0x0001bec8   Section        0  main.o(i.uart_send_str)
+    uart_send_str                            0x0001bec9   Thumb Code    44  main.o(i.uart_send_str)
+    i.uint16_encode                          0x0001befc   Section        0  ble_advdata.o(i.uint16_encode)
+    uint16_encode                            0x0001befd   Thumb Code    10  ble_advdata.o(i.uint16_encode)
+    i.user_id_get                            0x0001bf08   Section        0  app_timer.o(i.user_id_get)
+    user_id_get                              0x0001bf09   Thumb Code    74  app_timer.o(i.user_id_get)
+    i.user_op_alloc                          0x0001bf5c   Section        0  app_timer.o(i.user_op_alloc)
+    user_op_alloc                            0x0001bf5d   Thumb Code    38  app_timer.o(i.user_op_alloc)
+    i.uuid_list_encode                       0x0001bf82   Section        0  ble_advdata.o(i.uuid_list_encode)
+    uuid_list_encode                         0x0001bf83   Thumb Code    48  ble_advdata.o(i.uuid_list_encode)
+    i.uuid_list_sized_encode                 0x0001bfb2   Section        0  ble_advdata.o(i.uuid_list_sized_encode)
+    uuid_list_sized_encode                   0x0001bfb3   Thumb Code   174  ble_advdata.o(i.uuid_list_sized_encode)
+    .constdata                               0x0001c060   Section        8  main.o(.constdata)
+    m_sensor_timer_id                        0x0001c060   Data           4  main.o(.constdata)
+    .constdata                               0x0001c068   Section       16  ble_nus.o(.constdata)
+    .constdata                               0x0001c078   Section       64  logf.o(.constdata)
+    logahi                                   0x0001c078   Data          32  logf.o(.constdata)
+    logalo                                   0x0001c098   Data          32  logf.o(.constdata)
+    .data                                    0x20002000   Section       40  mpu6050.o(.data)
+    window_index                             0x20002000   Data           1  mpu6050.o(.data)
+    window_filled                            0x20002001   Data           1  mpu6050.o(.data)
+    first_read                               0x20002002   Data           1  mpu6050.o(.data)
+    accel_offset_x                           0x20002004   Data           2  mpu6050.o(.data)
+    accel_offset_y                           0x20002006   Data           2  mpu6050.o(.data)
+    accel_offset_z                           0x20002008   Data           2  mpu6050.o(.data)
+    accel_scale_x                            0x2000200c   Data           4  mpu6050.o(.data)
+    accel_scale_y                            0x20002010   Data           4  mpu6050.o(.data)
+    accel_scale_z                            0x20002014   Data           4  mpu6050.o(.data)
+    last_accel_x_g                           0x20002018   Data           4  mpu6050.o(.data)
+    last_accel_y_g                           0x2000201c   Data           4  mpu6050.o(.data)
+    last_accel_z_g                           0x20002020   Data           4  mpu6050.o(.data)
+    last_accel_total_g                       0x20002024   Data           4  mpu6050.o(.data)
+    .data                                    0x20002028   Section       12  hr_spo2_algorithm.o(.data)
+    hr_hist_idx                              0x20002028   Data           1  hr_spo2_algorithm.o(.data)
+    hr_hist_count                            0x20002029   Data           1  hr_spo2_algorithm.o(.data)
+    spo2_hist_idx                            0x2000202a   Data           1  hr_spo2_algorithm.o(.data)
+    spo2_hist_count                          0x2000202b   Data           1  hr_spo2_algorithm.o(.data)
+    hr_history                               0x2000202c   Data           8  hr_spo2_algorithm.o(.data)
+    .data                                    0x20002034   Section        4  main.o(.data)
+    m_sensor_read_flag                       0x20002034   Data           1  main.o(.data)
+    m_conn_handle                            0x20002036   Data           2  main.o(.data)
+    .data                                    0x20002038   Section       20  softdevice_handler.o(.data)
+    m_softdevice_enabled                     0x20002038   Data           1  softdevice_handler.o(.data)
+    m_ble_evt_buffer_size                    0x2000203a   Data           2  softdevice_handler.o(.data)
+    m_evt_schedule_func                      0x2000203c   Data           4  softdevice_handler.o(.data)
+    mp_ble_evt_buffer                        0x20002040   Data           4  softdevice_handler.o(.data)
+    m_ble_evt_handler                        0x20002044   Data           4  softdevice_handler.o(.data)
+    m_sys_evt_handler                        0x20002048   Data           4  softdevice_handler.o(.data)
+    .data                                    0x2000204c   Section       32  app_timer.o(.data)
+    m_user_array_size                        0x2000204c   Data           1  app_timer.o(.data)
+    m_ticks_elapsed_q_read_ind               0x2000204d   Data           1  app_timer.o(.data)
+    m_ticks_elapsed_q_write_ind              0x2000204e   Data           1  app_timer.o(.data)
+    m_rtc1_running                           0x2000204f   Data           1  app_timer.o(.data)
+    m_rtc1_reset                             0x20002050   Data           1  app_timer.o(.data)
+    mp_users                                 0x20002054   Data           4  app_timer.o(.data)
+    mp_timer_id_head                         0x20002058   Data           4  app_timer.o(.data)
+    m_ticks_latest                           0x2000205c   Data           4  app_timer.o(.data)
+    m_evt_schedule_func                      0x20002060   Data           4  app_timer.o(.data)
+    m_ticks_elapsed                          0x20002064   Data           8  app_timer.o(.data)
+    .data                                    0x2000206c   Section        4  system_nrf51.o(.data)
+    __tagsym$$used                           0x2000206c   Number         0  system_nrf51.o(.data)
+    .data                                    0x20002070   Section        4  errno.o(.data)
+    _errno                                   0x20002070   Data           4  errno.o(.data)
+    .bss                                     0x20002074   Section       40  mpu6050.o(.bss)
+    accel_window                             0x20002074   Data          40  mpu6050.o(.bss)
+    .bss                                     0x2000209c   Section       16  hr_spo2_algorithm.o(.bss)
+    spo2_history                             0x2000209c   Data          16  hr_spo2_algorithm.o(.bss)
+    .bss                                     0x200020ac   Section       32  main.o(.bss)
+    m_sensor_timer_id_data                   0x200020ac   Data          32  main.o(.bss)
+    .bss                                     0x200020cc   Section     1356  main.o(.bss)
+    BLE_EVT_BUFFER                           0x200020cc   Data          72  main.o(.bss)
+    APP_TIMER_BUF                            0x20002114   Data         456  main.o(.bss)
+    m_ir_buffer                              0x200022dc   Data         400  main.o(.bss)
+    m_red_buffer                             0x2000246c   Data         400  main.o(.bss)
+    m_nus                                    0x200025fc   Data          28  main.o(.bss)
+    STACK                                    0x20002618   Section     2048  arm_startup_nrf51.o(STACK)
+
+    Global Symbols
+
+    Symbol Name                              Value     Ov Type        Size  Object(Section)
+
+    BuildAttributes$$THM_ISAv3M$S$PE$A:L22$X:L11$S22$IEEE1$IW$USESV6$~STKCKD$USESV7$~SHL$OTIME$ROPI$IEEEX$EBA8$MICROLIB$REQ8$PRES8$EABIv2 0x00000000   Number         0  anon$$obj.o ABSOLUTE
+    __ARM_use_no_argv                        0x00000000   Number         0  main.o ABSOLUTE
+    _printf_a                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_c                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_charcount                        0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_d                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_e                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_f                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_flags                            0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_fp_dec                           0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_fp_hex                           0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_g                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_i                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_int_dec                          0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_l                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_lc                               0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_ll                               0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_lld                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_lli                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_llo                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_llu                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_llx                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_longlong_dec                     0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_longlong_hex                     0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_longlong_oct                     0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_ls                               0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_mbtowc                           0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_n                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_o                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_p                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_percent                          0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_pre_padding                      0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_return_value                     0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_s                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_sizespec                         0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_str                              0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_truncate_signed                  0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_truncate_unsigned                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_u                                0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_wc                               0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_wctomb                           0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_widthprec                        0x00000000   Number         0  stubs.o ABSOLUTE
+    _printf_x                                0x00000000   Number         0  stubs.o ABSOLUTE
+    __arm_fini_                               - Undefined Weak Reference
+    __cpp_initialize__aeabi_                  - Undefined Weak Reference
+    __cxa_finalize                            - Undefined Weak Reference
+    __decompress                              - Undefined Weak Reference
+    _clock_init                               - Undefined Weak Reference
+    _microlib_exit                            - Undefined Weak Reference
+    __Vectors_Size                           0x000000c0   Number         0  arm_startup_nrf51.o ABSOLUTE
+    __Vectors                                0x00018000   Data           4  arm_startup_nrf51.o(RESET)
+    __Vectors_End                            0x000180c0   Data           0  arm_startup_nrf51.o(RESET)
+    __main                                   0x000180c1   Thumb Code     0  entry.o(.ARM.Collect$$$$00000000)
+    _main_stk                                0x000180c1   Thumb Code     0  entry2.o(.ARM.Collect$$$$00000001)
+    _main_scatterload                        0x000180c5   Thumb Code     0  entry5.o(.ARM.Collect$$$$00000004)
+    __main_after_scatterload                 0x000180c9   Thumb Code     0  entry5.o(.ARM.Collect$$$$00000004)
+    _main_clock                              0x000180c9   Thumb Code     0  entry7b.o(.ARM.Collect$$$$00000008)
+    _main_cpp_init                           0x000180c9   Thumb Code     0  entry8b.o(.ARM.Collect$$$$0000000A)
+    _main_init                               0x000180c9   Thumb Code     0  entry9a.o(.ARM.Collect$$$$0000000B)
+    __rt_lib_shutdown_fini                   0x000180d1   Thumb Code     0  entry12b.o(.ARM.Collect$$$$0000000E)
+    __rt_final_cpp                           0x000180d5   Thumb Code     0  entry10a.o(.ARM.Collect$$$$0000000F)
+    __rt_final_exit                          0x000180d5   Thumb Code     0  entry11a.o(.ARM.Collect$$$$00000011)
+    __asm___15_twi_hw_master_c_959ec897__nrf_delay_us 0x000180d9   Thumb Code    30  twi_hw_master.o(.emb_text)
+    __asm___11_nrf_delay_c_532987f3__nrf_delay_us 0x000180f9   Thumb Code    30  nrf_delay.o(.emb_text)
+    __asm___11_app_timer_c_cd27f9c3__nrf_delay_us 0x00018119   Thumb Code    30  app_timer.o(.emb_text)
+    Reset_Handler                            0x00018139   Thumb Code    26  arm_startup_nrf51.o(.text)
+    NMI_Handler                              0x00018153   Thumb Code     2  arm_startup_nrf51.o(.text)
+    HardFault_Handler                        0x00018155   Thumb Code     2  arm_startup_nrf51.o(.text)
+    SVC_Handler                              0x00018157   Thumb Code     2  arm_startup_nrf51.o(.text)
+    PendSV_Handler                           0x00018159   Thumb Code     2  arm_startup_nrf51.o(.text)
+    SysTick_Handler                          0x0001815b   Thumb Code     2  arm_startup_nrf51.o(.text)
+    ADC_IRQHandler                           0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    CCM_AAR_IRQHandler                       0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    ECB_IRQHandler                           0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    GPIOTE_IRQHandler                        0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    LPCOMP_IRQHandler                        0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    POWER_CLOCK_IRQHandler                   0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    QDEC_IRQHandler                          0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    RADIO_IRQHandler                         0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    RNG_IRQHandler                           0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    RTC0_IRQHandler                          0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    SPI0_TWI0_IRQHandler                     0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    SPI1_TWI1_IRQHandler                     0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    SWI1_IRQHandler                          0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    SWI3_IRQHandler                          0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    SWI4_IRQHandler                          0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    SWI5_IRQHandler                          0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    TEMP_IRQHandler                          0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    TIMER0_IRQHandler                        0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    TIMER1_IRQHandler                        0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    TIMER2_IRQHandler                        0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    UART0_IRQHandler                         0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    WDT_IRQHandler                           0x0001815d   Thumb Code     0  arm_startup_nrf51.o(.text)
+    __aeabi_uidiv                            0x00018171   Thumb Code     0  uidiv.o(.text)
+    __aeabi_uidivmod                         0x00018171   Thumb Code    44  uidiv.o(.text)
+    __aeabi_memcpy                           0x0001819d   Thumb Code    36  memcpya.o(.text)
+    __aeabi_memcpy4                          0x0001819d   Thumb Code     0  memcpya.o(.text)
+    __aeabi_memcpy8                          0x0001819d   Thumb Code     0  memcpya.o(.text)
+    __aeabi_memset                           0x000181c1   Thumb Code    14  memseta.o(.text)
+    __aeabi_memset4                          0x000181c1   Thumb Code     0  memseta.o(.text)
+    __aeabi_memset8                          0x000181c1   Thumb Code     0  memseta.o(.text)
+    __aeabi_memclr                           0x000181cf   Thumb Code     4  memseta.o(.text)
+    __aeabi_memclr4                          0x000181cf   Thumb Code     0  memseta.o(.text)
+    __aeabi_memclr8                          0x000181cf   Thumb Code     0  memseta.o(.text)
+    _memset$wrapper                          0x000181d3   Thumb Code    18  memseta.o(.text)
+    strlen                                   0x000181e5   Thumb Code    14  strlen.o(.text)
+    __aeabi_fadd                             0x000181f3   Thumb Code   162  fadd.o(.text)
+    __aeabi_fsub                             0x00018295   Thumb Code     8  fadd.o(.text)
+    __aeabi_frsub                            0x0001829d   Thumb Code     8  fadd.o(.text)
+    __aeabi_fmul                             0x000182a5   Thumb Code   122  fmul.o(.text)
+    __aeabi_fdiv                             0x0001831f   Thumb Code   124  fdiv.o(.text)
+    __ARM_scalbnf                            0x0001839b   Thumb Code    24  fscalb.o(.text)
+    scalbnf                                  0x0001839b   Thumb Code     0  fscalb.o(.text)
+    __aeabi_dadd                             0x000183b5   Thumb Code   330  dadd.o(.text)
+    __aeabi_dsub                             0x000184ff   Thumb Code    12  dadd.o(.text)
+    __aeabi_drsub                            0x0001850b   Thumb Code    12  dadd.o(.text)
+    __aeabi_ddiv                             0x0001851d   Thumb Code   234  ddiv.o(.text)
+    __aeabi_i2f                              0x0001860d   Thumb Code    22  fflti.o(.text)
+    __aeabi_ui2f                             0x00018623   Thumb Code    14  ffltui.o(.text)
+    __aeabi_i2d                              0x00018631   Thumb Code    34  dflti.o(.text)
+    __aeabi_f2d                              0x00018659   Thumb Code    40  f2d.o(.text)
+    __aeabi_d2f                              0x00018681   Thumb Code    56  d2f.o(.text)
+    __aeabi_cfcmpeq                          0x000186b9   Thumb Code     0  cfcmple.o(.text)
+    __aeabi_cfcmple                          0x000186b9   Thumb Code    20  cfcmple.o(.text)
+    __aeabi_cfrcmple                         0x000186cd   Thumb Code    20  cfrcmple.o(.text)
+    __aeabi_uldivmod                         0x000186e1   Thumb Code    96  uldiv.o(.text)
+    __aeabi_llsl                             0x00018741   Thumb Code    32  llshl.o(.text)
+    _ll_shift_l                              0x00018741   Thumb Code     0  llshl.o(.text)
+    __aeabi_lasr                             0x00018761   Thumb Code    38  llsshr.o(.text)
+    _ll_sshift_r                             0x00018761   Thumb Code     0  llsshr.o(.text)
+    __I$use$fp                               0x00018787   Thumb Code     0  iusefp.o(.text)
+    _float_round                             0x00018787   Thumb Code    16  fepilogue.o(.text)
+    _float_epilogue                          0x00018797   Thumb Code   114  fepilogue.o(.text)
+    _double_round                            0x00018809   Thumb Code    26  depilogue.o(.text)
+    _double_epilogue                         0x00018823   Thumb Code   164  depilogue.o(.text)
+    __aeabi_dmul                             0x000188c9   Thumb Code   202  dmul.o(.text)
+    _dsqrt                                   0x00018999   Thumb Code   162  dsqrt.o(.text)
+    __aeabi_d2ulz                            0x00018a3d   Thumb Code    54  dfixul.o(.text)
+    __aeabi_cdrcmple                         0x00018a7d   Thumb Code    38  cdrcmple.o(.text)
+    __scatterload                            0x00018aa5   Thumb Code    28  init.o(.text)
+    __scatterload_rt2                        0x00018aa5   Thumb Code     0  init.o(.text)
+    __aeabi_llsr                             0x00018ac9   Thumb Code    34  llushr.o(.text)
+    _ll_ushift_r                             0x00018ac9   Thumb Code     0  llushr.o(.text)
+    MAX30102_Init                            0x00018aeb   Thumb Code    68  max30102.o(i.MAX30102_Init)
+    MAX30102_IsFIFOReady                     0x00018b2f   Thumb Code    46  max30102.o(i.MAX30102_IsFIFOReady)
+    MAX30102_ReadFIFO                        0x00018b5d   Thumb Code   106  max30102.o(i.MAX30102_ReadFIFO)
+    MAX30102_ReadReg                         0x00018bc7   Thumb Code    18  max30102.o(i.MAX30102_ReadReg)
+    MAX30102_StartSensor                     0x00018bd9   Thumb Code    68  max30102.o(i.MAX30102_StartSensor)
+    MAX30102_StopSensor                      0x00018c1d   Thumb Code    28  max30102.o(i.MAX30102_StopSensor)
+    MPU6050_Init                             0x00018c39   Thumb Code   136  mpu6050.o(i.MPU6050_Init)
+    MPU6050_ProcessData                      0x00018cc1   Thumb Code   346  mpu6050.o(i.MPU6050_ProcessData)
+    MPU6050_Read                             0x00018e45   Thumb Code    80  mpu6050.o(i.MPU6050_Read)
+    MPU6050_ReadConfig                       0x00018e99   Thumb Code    26  mpu6050.o(i.MPU6050_ReadConfig)
+    MPU6050_ResetSlidingWindow               0x00018eb5   Thumb Code    42  mpu6050.o(i.MPU6050_ResetSlidingWindow)
+    MPU6050_UpdateSlidingWindow              0x00018ee9   Thumb Code   202  mpu6050.o(i.MPU6050_UpdateSlidingWindow)
+    NTC_Read                                 0x00019021   Thumb Code   124  ntc.o(i.NTC_Read)
+    RTC1_IRQHandler                          0x000190b9   Thumb Code    28  app_timer.o(i.RTC1_IRQHandler)
+    SWI0_IRQHandler                          0x000190d9   Thumb Code     8  app_timer.o(i.SWI0_IRQHandler)
+    SWI2_IRQHandler                          0x000190e1   Thumb Code    32  softdevice_handler.o(i.SWI2_IRQHandler)
+    SystemInit                               0x00019105   Thumb Code     8  system_nrf51.o(i.SystemInit)
+    __0snprintf                              0x00019115   Thumb Code    50  printfa.o(i.__0snprintf)
+    __1snprintf                              0x00019115   Thumb Code     0  printfa.o(i.__0snprintf)
+    __2snprintf                              0x00019115   Thumb Code     0  printfa.o(i.__0snprintf)
+    __c89snprintf                            0x00019115   Thumb Code     0  printfa.o(i.__0snprintf)
+    snprintf                                 0x00019115   Thumb Code     0  printfa.o(i.__0snprintf)
+    __ARM_clz                                0x0001914d   Thumb Code    46  depilogue.o(i.__ARM_clz)
+    __mathlib_flt_divzero                    0x00019209   Thumb Code    14  funder.o(i.__mathlib_flt_divzero)
+    __mathlib_flt_infnan                     0x00019217   Thumb Code    10  funder.o(i.__mathlib_flt_infnan)
+    __mathlib_flt_invalid                    0x00019221   Thumb Code    12  funder.o(i.__mathlib_flt_invalid)
+    __scatterload_copy                       0x0001922d   Thumb Code    14  handlers.o(i.__scatterload_copy)
+    __scatterload_null                       0x0001923b   Thumb Code     2  handlers.o(i.__scatterload_null)
+    __scatterload_zeroinit                   0x0001923d   Thumb Code    14  handlers.o(i.__scatterload_zeroinit)
+    __set_errno                              0x0001924d   Thumb Code     6  errno.o(i.__set_errno)
+    adv_data_encode                          0x00019ba5   Thumb Code   534  ble_advdata.o(i.adv_data_encode)
+    advertising_start                        0x00019dbd   Thumb Code    50  main.o(i.advertising_start)
+    app_error_handler                        0x00019e09   Thumb Code    16  main.o(i.app_error_handler)
+    app_timer_create                         0x00019e31   Thumb Code    44  app_timer.o(i.app_timer_create)
+    app_timer_init                           0x00019e61   Thumb Code   126  app_timer.o(i.app_timer_init)
+    app_timer_start                          0x00019ee9   Thumb Code   116  app_timer.o(i.app_timer_start)
+    app_timer_stop                           0x00019f65   Thumb Code    80  app_timer.o(i.app_timer_stop)
+    ble_advdata_set                          0x00019fb9   Thumb Code   104  ble_advdata.o(i.ble_advdata_set)
+    ble_nus_init                             0x0001a099   Thumb Code    98  ble_nus.o(i.ble_nus_init)
+    ble_nus_on_ble_evt                       0x0001a101   Thumb Code    88  ble_nus.o(i.ble_nus_on_ble_evt)
+    hr_spo2_process                          0x0001a5a1   Thumb Code   648  hr_spo2_algorithm.o(i.hr_spo2_process)
+    intern_softdevice_events_execute         0x0001a849   Thumb Code   124  softdevice_handler.o(i.intern_softdevice_events_execute)
+    __mathlib_logf                           0x0001aaad   Thumb Code     0  logf.o(i.logf)
+    logf                                     0x0001aaad   Thumb Code   338  logf.o(i.logf)
+    main                                     0x0001ac29   Thumb Code   316  main.o(i.main)
+    nrf_delay_ms                             0x0001b131   Thumb Code    24  nrf_delay.o(i.nrf_delay_ms)
+    softdevice_assertion_handler             0x0001b95b   Thumb Code    12  softdevice_handler.o(i.softdevice_assertion_handler)
+    softdevice_ble_evt_handler_set           0x0001b969   Thumb Code    16  softdevice_handler.o(i.softdevice_ble_evt_handler_set)
+    softdevice_handler_init                  0x0001b97d   Thumb Code    40  softdevice_handler.o(i.softdevice_handler_init)
+    sqrt                                     0x0001b9ad   Thumb Code    66  sqrt.o(i.sqrt)
+    twi_master_init                          0x0001bbc5   Thumb Code    66  twi_hw_master.o(i.twi_master_init)
+    twi_master_transfer                      0x0001bce1   Thumb Code    58  twi_hw_master.o(i.twi_master_transfer)
+    Region$$Table$$Base                      0x0001c0b8   Number         0  anon$$obj.o(Region$$Table)
+    Region$$Table$$Limit                     0x0001c0d8   Number         0  anon$$obj.o(Region$$Table)
+    SystemCoreClock                          0x2000206c   Data           4  system_nrf51.o(.data)
+    __initial_sp                             0x20002e18   Data           0  arm_startup_nrf51.o(STACK)
+
+
+
+==============================================================================
+
+Memory Map of the image
+
+  Image Entry point : 0x000180c1
+
+  Load Region LR_IROM1 (Base: 0x00018000, Size: 0x0000414c, Max: 0x00028000, ABSOLUTE)
+
+    Execution Region ER_IROM1 (Exec base: 0x00018000, Load base: 0x00018000, Size: 0x000040d8, Max: 0x00028000, ABSOLUTE)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x00018000   0x00018000   0x000000c0   Data   RO         1493    RESET               arm_startup_nrf51.o
+    0x000180c0   0x000180c0   0x00000000   Code   RO         1563  * .ARM.Collect$$$$00000000  mc_p.l(entry.o)
+    0x000180c0   0x000180c0   0x00000004   Code   RO         1879    .ARM.Collect$$$$00000001  mc_p.l(entry2.o)
+    0x000180c4   0x000180c4   0x00000004   Code   RO         1882    .ARM.Collect$$$$00000004  mc_p.l(entry5.o)
+    0x000180c8   0x000180c8   0x00000000   Code   RO         1884    .ARM.Collect$$$$00000008  mc_p.l(entry7b.o)
+    0x000180c8   0x000180c8   0x00000000   Code   RO         1886    .ARM.Collect$$$$0000000A  mc_p.l(entry8b.o)
+    0x000180c8   0x000180c8   0x00000008   Code   RO         1887    .ARM.Collect$$$$0000000B  mc_p.l(entry9a.o)
+    0x000180d0   0x000180d0   0x00000004   Code   RO         1894    .ARM.Collect$$$$0000000E  mc_p.l(entry12b.o)
+    0x000180d4   0x000180d4   0x00000000   Code   RO         1889    .ARM.Collect$$$$0000000F  mc_p.l(entry10a.o)
+    0x000180d4   0x000180d4   0x00000000   Code   RO         1891    .ARM.Collect$$$$00000011  mc_p.l(entry11a.o)
+    0x000180d4   0x000180d4   0x00000004   Code   RO         1880    .ARM.Collect$$$$00002712  mc_p.l(entry2.o)
+    0x000180d8   0x000180d8   0x0000001e   Code   RO          571    .emb_text           twi_hw_master.o
+    0x000180f6   0x000180f6   0x00000002   PAD
+    0x000180f8   0x000180f8   0x0000001e   Code   RO          619    .emb_text           nrf_delay.o
+    0x00018116   0x00018116   0x00000002   PAD
+    0x00018118   0x00018118   0x0000001e   Code   RO         1282    .emb_text           app_timer.o
+    0x00018136   0x00018136   0x00000002   PAD
+    0x00018138   0x00018138   0x00000038   Code   RO         1494    .text               arm_startup_nrf51.o
+    0x00018170   0x00018170   0x0000002c   Code   RO         1566    .text               mc_p.l(uidiv.o)
+    0x0001819c   0x0001819c   0x00000024   Code   RO         1570    .text               mc_p.l(memcpya.o)
+    0x000181c0   0x000181c0   0x00000024   Code   RO         1572    .text               mc_p.l(memseta.o)
+    0x000181e4   0x000181e4   0x0000000e   Code   RO         1574    .text               mc_p.l(strlen.o)
+    0x000181f2   0x000181f2   0x000000b2   Code   RO         1839    .text               mf_p.l(fadd.o)
+    0x000182a4   0x000182a4   0x0000007a   Code   RO         1841    .text               mf_p.l(fmul.o)
+    0x0001831e   0x0001831e   0x0000007c   Code   RO         1843    .text               mf_p.l(fdiv.o)
+    0x0001839a   0x0001839a   0x00000018   Code   RO         1845    .text               mf_p.l(fscalb.o)
+    0x000183b2   0x000183b2   0x00000002   PAD
+    0x000183b4   0x000183b4   0x00000168   Code   RO         1847    .text               mf_p.l(dadd.o)
+    0x0001851c   0x0001851c   0x000000f0   Code   RO         1849    .text               mf_p.l(ddiv.o)
+    0x0001860c   0x0001860c   0x00000016   Code   RO         1851    .text               mf_p.l(fflti.o)
+    0x00018622   0x00018622   0x0000000e   Code   RO         1853    .text               mf_p.l(ffltui.o)
+    0x00018630   0x00018630   0x00000028   Code   RO         1855    .text               mf_p.l(dflti.o)
+    0x00018658   0x00018658   0x00000028   Code   RO         1857    .text               mf_p.l(f2d.o)
+    0x00018680   0x00018680   0x00000038   Code   RO         1859    .text               mf_p.l(d2f.o)
+    0x000186b8   0x000186b8   0x00000014   Code   RO         1861    .text               mf_p.l(cfcmple.o)
+    0x000186cc   0x000186cc   0x00000014   Code   RO         1863    .text               mf_p.l(cfrcmple.o)
+    0x000186e0   0x000186e0   0x00000060   Code   RO         1898    .text               mc_p.l(uldiv.o)
+    0x00018740   0x00018740   0x00000020   Code   RO         1900    .text               mc_p.l(llshl.o)
+    0x00018760   0x00018760   0x00000026   Code   RO         1902    .text               mc_p.l(llsshr.o)
+    0x00018786   0x00018786   0x00000000   Code   RO         1911    .text               mc_p.l(iusefp.o)
+    0x00018786   0x00018786   0x00000082   Code   RO         1912    .text               mf_p.l(fepilogue.o)
+    0x00018808   0x00018808   0x000000be   Code   RO         1914    .text               mf_p.l(depilogue.o)
+    0x000188c6   0x000188c6   0x00000002   PAD
+    0x000188c8   0x000188c8   0x000000d0   Code   RO         1918    .text               mf_p.l(dmul.o)
+    0x00018998   0x00018998   0x000000a2   Code   RO         1920    .text               mf_p.l(dsqrt.o)
+    0x00018a3a   0x00018a3a   0x00000002   PAD
+    0x00018a3c   0x00018a3c   0x00000040   Code   RO         1922    .text               mf_p.l(dfixul.o)
+    0x00018a7c   0x00018a7c   0x00000028   Code   RO         1926    .text               mf_p.l(cdrcmple.o)
+    0x00018aa4   0x00018aa4   0x00000024   Code   RO         1928    .text               mc_p.l(init.o)
+    0x00018ac8   0x00018ac8   0x00000022   Code   RO         1931    .text               mc_p.l(llushr.o)
+    0x00018aea   0x00018aea   0x00000044   Code   RO          297    i.MAX30102_Init     max30102.o
+    0x00018b2e   0x00018b2e   0x0000002e   Code   RO          298    i.MAX30102_IsFIFOReady  max30102.o
+    0x00018b5c   0x00018b5c   0x0000006a   Code   RO          299    i.MAX30102_ReadFIFO  max30102.o
+    0x00018bc6   0x00018bc6   0x00000012   Code   RO          300    i.MAX30102_ReadReg  max30102.o
+    0x00018bd8   0x00018bd8   0x00000044   Code   RO          302    i.MAX30102_StartSensor  max30102.o
+    0x00018c1c   0x00018c1c   0x0000001c   Code   RO          303    i.MAX30102_StopSensor  max30102.o
+    0x00018c38   0x00018c38   0x00000088   Code   RO          169    i.MPU6050_Init      mpu6050.o
+    0x00018cc0   0x00018cc0   0x00000184   Code   RO          170    i.MPU6050_ProcessData  mpu6050.o
+    0x00018e44   0x00018e44   0x00000054   Code   RO          171    i.MPU6050_Read      mpu6050.o
+    0x00018e98   0x00018e98   0x0000001a   Code   RO          172    i.MPU6050_ReadConfig  mpu6050.o
+    0x00018eb2   0x00018eb2   0x00000002   PAD
+    0x00018eb4   0x00018eb4   0x00000034   Code   RO          173    i.MPU6050_ResetSlidingWindow  mpu6050.o
+    0x00018ee8   0x00018ee8   0x000000dc   Code   RO          174    i.MPU6050_UpdateSlidingWindow  mpu6050.o
+    0x00018fc4   0x00018fc4   0x0000005c   Code   RO          124    i.NTC_CalculateTemperature  ntc.o
+    0x00019020   0x00019020   0x00000098   Code   RO          125    i.NTC_Read          ntc.o
+    0x000190b8   0x000190b8   0x00000020   Code   RO         1283    i.RTC1_IRQHandler   app_timer.o
+    0x000190d8   0x000190d8   0x00000008   Code   RO         1284    i.SWI0_IRQHandler   app_timer.o
+    0x000190e0   0x000190e0   0x00000024   Code   RO         1215    i.SWI2_IRQHandler   softdevice_handler.o
+    0x00019104   0x00019104   0x00000010   Code   RO         1501    i.SystemInit        system_nrf51.o
+    0x00019114   0x00019114   0x00000038   Code   RO         1812    i.__0snprintf       mc_p.l(printfa.o)
+    0x0001914c   0x0001914c   0x0000002e   Code   RO         1916    i.__ARM_clz         mf_p.l(depilogue.o)
+    0x0001917a   0x0001917a   0x00000002   PAD
+    0x0001917c   0x0001917c   0x00000018   Code   RO         1285    i.__NVIC_ClearPendingIRQ  app_timer.o
+    0x00019194   0x00019194   0x00000018   Code   RO         1286    i.__NVIC_EnableIRQ  app_timer.o
+    0x000191ac   0x000191ac   0x00000018   Code   RO         1287    i.__NVIC_SetPendingIRQ  app_timer.o
+    0x000191c4   0x000191c4   0x00000044   Code   RO         1288    i.__NVIC_SetPriority  app_timer.o
+    0x00019208   0x00019208   0x0000000e   Code   RO         1865    i.__mathlib_flt_divzero  m_ps.l(funder.o)
+    0x00019216   0x00019216   0x0000000a   Code   RO         1866    i.__mathlib_flt_infnan  m_ps.l(funder.o)
+    0x00019220   0x00019220   0x0000000c   Code   RO         1868    i.__mathlib_flt_invalid  m_ps.l(funder.o)
+    0x0001922c   0x0001922c   0x0000000e   Code   RO         1936    i.__scatterload_copy  mc_p.l(handlers.o)
+    0x0001923a   0x0001923a   0x00000002   Code   RO         1937    i.__scatterload_null  mc_p.l(handlers.o)
+    0x0001923c   0x0001923c   0x0000000e   Code   RO         1938    i.__scatterload_zeroinit  mc_p.l(handlers.o)
+    0x0001924a   0x0001924a   0x00000002   PAD
+    0x0001924c   0x0001924c   0x0000000c   Code   RO         1906    i.__set_errno       mc_p.l(errno.o)
+    0x00019258   0x00019258   0x00000174   Code   RO         1818    i._fp_digits        mc_p.l(printfa.o)
+    0x000193cc   0x000193cc   0x000006f0   Code   RO         1819    i._printf_core      mc_p.l(printfa.o)
+    0x00019abc   0x00019abc   0x00000020   Code   RO         1820    i._printf_post_padding  mc_p.l(printfa.o)
+    0x00019adc   0x00019adc   0x0000002c   Code   RO         1821    i._printf_pre_padding  mc_p.l(printfa.o)
+    0x00019b08   0x00019b08   0x00000016   Code   RO         1822    i._snputc           mc_p.l(printfa.o)
+    0x00019b1e   0x00019b1e   0x00000002   PAD
+    0x00019b20   0x00019b20   0x00000040   Code   RO          242    i.add_hr_history    hr_spo2_algorithm.o
+    0x00019b60   0x00019b60   0x00000044   Code   RO          243    i.add_spo2_history  hr_spo2_algorithm.o
+    0x00019ba4   0x00019ba4   0x00000216   Code   RO          951    i.adv_data_encode   ble_advdata.o
+    0x00019dba   0x00019dba   0x00000002   PAD
+    0x00019dbc   0x00019dbc   0x0000004c   Code   RO          380    i.advertising_start  main.o
+    0x00019e08   0x00019e08   0x00000028   Code   RO          381    i.app_error_handler  main.o
+    0x00019e30   0x00019e30   0x00000030   Code   RO         1291    i.app_timer_create  app_timer.o
+    0x00019e60   0x00019e60   0x00000088   Code   RO         1292    i.app_timer_init    app_timer.o
+    0x00019ee8   0x00019ee8   0x0000007c   Code   RO         1293    i.app_timer_start   app_timer.o
+    0x00019f64   0x00019f64   0x00000054   Code   RO         1294    i.app_timer_stop    app_timer.o
+    0x00019fb8   0x00019fb8   0x00000068   Code   RO          952    i.ble_advdata_set   ble_advdata.o
+    0x0001a020   0x0001a020   0x0000005e   Code   RO          953    i.ble_device_addr_encode  ble_advdata.o
+    0x0001a07e   0x0001a07e   0x00000002   PAD
+    0x0001a080   0x0001a080   0x00000018   Code   RO          383    i.ble_evt_dispatch  main.o
+    0x0001a098   0x0001a098   0x00000068   Code   RO          898    i.ble_nus_init      ble_nus.o
+    0x0001a100   0x0001a100   0x00000058   Code   RO          899    i.ble_nus_on_ble_evt  ble_nus.o
+    0x0001a158   0x0001a158   0x000000d0   Code   RO          384    i.ble_send_str      main.o
+    0x0001a228   0x0001a228   0x00000078   Code   RO          385    i.ble_stack_init    main.o
+    0x0001a2a0   0x0001a2a0   0x0000009c   Code   RO         1296    i.compare_reg_update  app_timer.o
+    0x0001a33c   0x0001a33c   0x00000088   Code   RO          954    i.conn_int_encode   ble_advdata.o
+    0x0001a3c4   0x0001a3c4   0x00000120   Code   RO          244    i.detect_signal     hr_spo2_algorithm.o
+    0x0001a4e4   0x0001a4e4   0x00000040   Code   RO         1297    i.elapsed_ticks_acquire  app_timer.o
+    0x0001a524   0x0001a524   0x0000007c   Code   RO          386    i.gap_params_init   main.o
+    0x0001a5a0   0x0001a5a0   0x000002a8   Code   RO          246    i.hr_spo2_process   hr_spo2_algorithm.o
+    0x0001a848   0x0001a848   0x00000080   Code   RO         1216    i.intern_softdevice_events_execute  softdevice_handler.o
+    0x0001a8c8   0x0001a8c8   0x00000054   Code   RO          955    i.le_role_encode    ble_advdata.o
+    0x0001a91c   0x0001a91c   0x000000bc   Code   RO         1298    i.list_deletions_handler  app_timer.o
+    0x0001a9d8   0x0001a9d8   0x000000d4   Code   RO         1299    i.list_insertions_handler  app_timer.o
+    0x0001aaac   0x0001aaac   0x0000017c   Code   RO         1546    i.logf              m_ps.l(logf.o)
+    0x0001ac28   0x0001ac28   0x0000033c   Code   RO          387    i.main              main.o
+    0x0001af64   0x0001af64   0x00000068   Code   RO          956    i.manuf_specific_data_encode  ble_advdata.o
+    0x0001afcc   0x0001afcc   0x00000022   Code   RO          304    i.max30102_register_read  max30102.o
+    0x0001afee   0x0001afee   0x00000016   Code   RO          305    i.max30102_register_write  max30102.o
+    0x0001b004   0x0001b004   0x00000054   Code   RO          247    i.moving_avg        hr_spo2_algorithm.o
+    0x0001b058   0x0001b058   0x00000024   Code   RO          175    i.mpu6050_register_read  mpu6050.o
+    0x0001b07c   0x0001b07c   0x00000016   Code   RO          176    i.mpu6050_register_write  mpu6050.o
+    0x0001b092   0x0001b092   0x0000009e   Code   RO          957    i.name_encode       ble_advdata.o
+    0x0001b130   0x0001b130   0x0000001c   Code   RO          620    i.nrf_delay_ms      nrf_delay.o
+    0x0001b14c   0x0001b14c   0x0000000a   Code   RO          388    i.nrf_uart_event_check  main.o
+    0x0001b156   0x0001b156   0x00000002   PAD
+    0x0001b158   0x0001b158   0x00000050   Code   RO          389    i.nus_data_handler  main.o
+    0x0001b1a8   0x0001b1a8   0x000000d0   Code   RO          390    i.on_ble_evt        main.o
+    0x0001b278   0x0001b278   0x00000390   Code   RO          391    i.read_and_send_sensors  main.o
+    0x0001b608   0x0001b608   0x0000004c   Code   RO         1300    i.rtc1_stop         app_timer.o
+    0x0001b654   0x0001b654   0x0000009e   Code   RO          901    i.rx_char_add       ble_nus.o
+    0x0001b6f2   0x0001b6f2   0x00000002   PAD
+    0x0001b6f4   0x0001b6f4   0x00000024   Code   RO          392    i.sensor_timer_handler  main.o
+    0x0001b718   0x0001b718   0x000001b4   Code   RO          393    i.sensors_init      main.o
+    0x0001b8cc   0x0001b8cc   0x0000008e   Code   RO          958    i.service_data_encode  ble_advdata.o
+    0x0001b95a   0x0001b95a   0x0000000c   Code   RO         1217    i.softdevice_assertion_handler  softdevice_handler.o
+    0x0001b966   0x0001b966   0x00000002   PAD
+    0x0001b968   0x0001b968   0x00000014   Code   RO         1218    i.softdevice_ble_evt_handler_set  softdevice_handler.o
+    0x0001b97c   0x0001b97c   0x00000030   Code   RO         1219    i.softdevice_handler_init  softdevice_handler.o
+    0x0001b9ac   0x0001b9ac   0x00000048   Code   RO         1556    i.sqrt              m_ps.l(sqrt.o)
+    0x0001b9f4   0x0001b9f4   0x00000084   Code   RO         1301    i.timer_list_handler  app_timer.o
+    0x0001ba78   0x0001ba78   0x00000040   Code   RO         1302    i.timer_list_insert  app_timer.o
+    0x0001bab8   0x0001bab8   0x00000084   Code   RO         1303    i.timer_timeouts_check  app_timer.o
+    0x0001bb3c   0x0001bb3c   0x00000088   Code   RO          572    i.twi_master_clear_bus  twi_hw_master.o
+    0x0001bbc4   0x0001bbc4   0x00000058   Code   RO          573    i.twi_master_init   twi_hw_master.o
+    0x0001bc1c   0x0001bc1c   0x000000c4   Code   RO          574    i.twi_master_read   twi_hw_master.o
+    0x0001bce0   0x0001bce0   0x00000040   Code   RO          575    i.twi_master_transfer  twi_hw_master.o
+    0x0001bd20   0x0001bd20   0x000000a0   Code   RO          576    i.twi_master_write  twi_hw_master.o
+    0x0001bdc0   0x0001bdc0   0x00000080   Code   RO          902    i.tx_char_add       ble_nus.o
+    0x0001be40   0x0001be40   0x00000088   Code   RO          394    i.uart_send_hex     main.o
+    0x0001bec8   0x0001bec8   0x00000034   Code   RO          395    i.uart_send_str     main.o
+    0x0001befc   0x0001befc   0x0000000a   Code   RO          959    i.uint16_encode     ble_advdata.o
+    0x0001bf06   0x0001bf06   0x00000002   PAD
+    0x0001bf08   0x0001bf08   0x00000054   Code   RO         1304    i.user_id_get       app_timer.o
+    0x0001bf5c   0x0001bf5c   0x00000026   Code   RO         1305    i.user_op_alloc     app_timer.o
+    0x0001bf82   0x0001bf82   0x00000030   Code   RO          960    i.uuid_list_encode  ble_advdata.o
+    0x0001bfb2   0x0001bfb2   0x000000ae   Code   RO          961    i.uuid_list_sized_encode  ble_advdata.o
+    0x0001c060   0x0001c060   0x00000008   Data   RO          398    .constdata          main.o
+    0x0001c068   0x0001c068   0x00000010   Data   RO          903    .constdata          ble_nus.o
+    0x0001c078   0x0001c078   0x00000040   Data   RO         1547    .constdata          m_ps.l(logf.o)
+    0x0001c0b8   0x0001c0b8   0x00000020   Data   RO         1934    Region$$Table       anon$$obj.o
+
+
+    Execution Region RW_IRAM1 (Exec base: 0x20002000, Load base: 0x0001c0d8, Size: 0x00000e18, Max: 0x00002000, ABSOLUTE)
+
+    Exec Addr    Load Addr    Size         Type   Attr      Idx    E Section Name        Object
+
+    0x20002000   0x0001c0d8   0x00000028   Data   RW          178    .data               mpu6050.o
+    0x20002028   0x0001c100   0x0000000c   Data   RW          249    .data               hr_spo2_algorithm.o
+    0x20002034   0x0001c10c   0x00000004   Data   RW          399    .data               main.o
+    0x20002038   0x0001c110   0x00000014   Data   RW         1223    .data               softdevice_handler.o
+    0x2000204c   0x0001c124   0x00000020   Data   RW         1306    .data               app_timer.o
+    0x2000206c   0x0001c144   0x00000004   Data   RW         1502    .data               system_nrf51.o
+    0x20002070   0x0001c148   0x00000004   Data   RW         1907    .data               mc_p.l(errno.o)
+    0x20002074        -       0x00000028   Zero   RW          177    .bss                mpu6050.o
+    0x2000209c        -       0x00000010   Zero   RW          248    .bss                hr_spo2_algorithm.o
+    0x200020ac        -       0x00000020   Zero   RW          396    .bss                main.o
+    0x200020cc        -       0x0000054c   Zero   RW          397    .bss                main.o
+    0x20002618        -       0x00000800   Zero   RW         1491    STACK               arm_startup_nrf51.o
+
+
+==============================================================================
+
+Image component sizes
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Object Name
+
+      1748        140          0         32          0      29783   app_timer.o
+        56         18        192          0       2048        668   arm_startup_nrf51.o
+      1588          6          0          0          0      18076   ble_advdata.o
+       478          6         16          0          0      25016   ble_nus.o
+      1184         54          0         12         16       7738   hr_spo2_algorithm.o
+      3290       1366          8          4       1388      56179   main.o
+       390          0          0          0          0       4991   max30102.o
+       964         74          0         40         40       8272   mpu6050.o
+        58          4          0          0          0       1715   nrf_delay.o
+       244         56          0          0          0       2635   ntc.o
+         0          0          0          0          0       1940   pstorage.o
+         0          0          0          0          0      23504   serial.o
+       244         20          0         20          0       6335   softdevice_handler.o
+        16          8          0          4          0       1567   system_nrf51.o
+       674         88          0          0          0       5816   twi_hw_master.o
+
+    ----------------------------------------------------------------------
+     10954       1840        248        112       3492     194235   Object Totals
+         0          0         32          0          0          0   (incl. Generated)
+        20          0          0          0          0          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Member Name
+
+        36          0          0          0          0        204   funder.o
+       380         42         64          0          0         76   logf.o
+        72          6          0          0          0         76   sqrt.o
+         0          0          0          0          0          0   entry.o
+         0          0          0          0          0          0   entry10a.o
+         0          0          0          0          0          0   entry11a.o
+         4          0          0          0          0          0   entry12b.o
+         8          4          0          0          0          0   entry2.o
+         4          0          0          0          0          0   entry5.o
+         0          0          0          0          0          0   entry7b.o
+         0          0          0          0          0          0   entry8b.o
+         8          4          0          0          0          0   entry9a.o
+        12          6          0          4          0         60   errno.o
+        30          0          0          0          0          0   handlers.o
+        36          8          0          0          0         68   init.o
+         0          0          0          0          0          0   iusefp.o
+        32          0          0          0          0         68   llshl.o
+        38          0          0          0          0         68   llsshr.o
+        34          0          0          0          0         68   llushr.o
+        36          0          0          0          0         60   memcpya.o
+        36          0          0          0          0        100   memseta.o
+      2302         96          0          0          0        480   printfa.o
+        14          0          0          0          0         60   strlen.o
+        44          0          0          0          0         72   uidiv.o
+        96          0          0          0          0         84   uldiv.o
+        40          2          0          0          0         68   cdrcmple.o
+        20          0          0          0          0         68   cfcmple.o
+        20          0          0          0          0         68   cfrcmple.o
+        56          0          0          0          0         68   d2f.o
+       360          6          0          0          0        140   dadd.o
+       240          6          0          0          0         84   ddiv.o
+       236          0          0          0          0        216   depilogue.o
+        64         10          0          0          0         68   dfixul.o
+        40          6          0          0          0         68   dflti.o
+       208          6          0          0          0         88   dmul.o
+       162          0          0          0          0         80   dsqrt.o
+        40          0          0          0          0         60   f2d.o
+       178          0          0          0          0        108   fadd.o
+       124          0          0          0          0         72   fdiv.o
+       130          0          0          0          0        144   fepilogue.o
+        22          0          0          0          0         68   fflti.o
+        14          0          0          0          0         68   ffltui.o
+       122          0          0          0          0         72   fmul.o
+        24          0          0          0          0         60   fscalb.o
+
+    ----------------------------------------------------------------------
+      5334        202         64          4          0       3212   Library Totals
+        12          0          0          0          0          0   (incl. Padding)
+
+    ----------------------------------------------------------------------
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   Library Name
+
+       488         48         64          0          0        356   m_ps.l
+      2734        118          0          4          0       1188   mc_p.l
+      2100         36          0          0          0       1668   mf_p.l
+
+    ----------------------------------------------------------------------
+      5334        202         64          4          0       3212   Library Totals
+
+    ----------------------------------------------------------------------
+
+==============================================================================
+
+
+      Code (inc. data)   RO Data    RW Data    ZI Data      Debug   
+
+     16288       2042        312        116       3492     192007   Grand Totals
+     16288       2042        312        116       3492     192007   ELF Image Totals
+     16288       2042        312        116          0          0   ROM Totals
+
+==============================================================================
+
+    Total RO  Size (Code + RO Data)                16600 (  16.21kB)
+    Total RW  Size (RW Data + ZI Data)              3608 (   3.52kB)
+    Total ROM Size (Code + RO Data + RW Data)      16716 (  16.32kB)
+
+==============================================================================
+

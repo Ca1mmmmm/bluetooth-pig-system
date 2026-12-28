@@ -1,0 +1,16 @@
+.\objects\dht11.o: DHT11.c
+.\objects\dht11.o: DHT11.h
+.\objects\dht11.o: C:\Users\Ca1mmmmm\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\dht11.o: ..\components\drivers_nrf\hal\nrf_gpio.h
+.\objects\dht11.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\NordicSemiconductor\nRF_DeviceFamilyPack\8.44.1\Device\Include\nrf.h
+.\objects\dht11.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\NordicSemiconductor\nRF_DeviceFamilyPack\8.44.1\Device\Include\nrf51.h
+.\objects\dht11.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h
+.\objects\dht11.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h
+.\objects\dht11.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h
+.\objects\dht11.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h
+.\objects\dht11.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\NordicSemiconductor\nRF_DeviceFamilyPack\8.44.1\Device\Include\system_nrf51.h
+.\objects\dht11.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\NordicSemiconductor\nRF_DeviceFamilyPack\8.44.1\Device\Include\nrf51_bitfields.h
+.\objects\dht11.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\NordicSemiconductor\nRF_DeviceFamilyPack\8.44.1\Device\Include\nrf51_deprecated.h
+.\objects\dht11.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\NordicSemiconductor\nRF_DeviceFamilyPack\8.44.1\Device\Include\compiler_abstraction.h
+.\objects\dht11.o: C:\Users\Ca1mmmmm\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\dht11.o: ..\components\drivers_nrf\delay\nrf_delay.h

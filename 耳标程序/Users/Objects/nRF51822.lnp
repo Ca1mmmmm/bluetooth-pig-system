@@ -1,0 +1,25 @@
+--cpu Cortex-M0
+".\objects\serial.o"
+".\objects\ntc.o"
+".\objects\mpu6050.o"
+".\objects\hr_spo2_algorithm.o"
+".\objects\max30102.o"
+".\objects\main.o"
+".\objects\twi_hw_master.o"
+".\objects\nrf_delay.o"
+".\objects\pstorage.o"
+".\objects\ble_nus.o"
+".\objects\ble_advdata.o"
+".\objects\ble_srv_common.o"
+".\objects\ble_conn_params.o"
+".\objects\ble_advertising.o"
+".\objects\softdevice_handler.o"
+".\objects\app_timer.o"
+".\objects\app_error.o"
+".\objects\app_util_platform.o"
+".\objects\arm_startup_nrf51.o"
+".\objects\system_nrf51.o"
+--library_type=microlib --strict --scatter ".\Objects\nRF51822.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\nRF51822.map" -o .\Objects\nRF51822.axf

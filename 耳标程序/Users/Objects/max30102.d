@@ -1,0 +1,16 @@
+.\objects\max30102.o: MAX30102.c
+.\objects\max30102.o: MAX30102.h
+.\objects\max30102.o: C:\Users\Ca1mmmmm\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\max30102.o: C:\Users\Ca1mmmmm\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\max30102.o: ..\components\drivers_nrf\twi_master\deprecated\twi_master.h
+.\objects\max30102.o: ..\components\drivers_nrf\delay\nrf_delay.h
+.\objects\max30102.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\NordicSemiconductor\nRF_DeviceFamilyPack\8.44.1\Device\Include\nrf.h
+.\objects\max30102.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\NordicSemiconductor\nRF_DeviceFamilyPack\8.44.1\Device\Include\nrf51.h
+.\objects\max30102.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h
+.\objects\max30102.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h
+.\objects\max30102.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h
+.\objects\max30102.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h
+.\objects\max30102.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\NordicSemiconductor\nRF_DeviceFamilyPack\8.44.1\Device\Include\system_nrf51.h
+.\objects\max30102.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\NordicSemiconductor\nRF_DeviceFamilyPack\8.44.1\Device\Include\nrf51_bitfields.h
+.\objects\max30102.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\NordicSemiconductor\nRF_DeviceFamilyPack\8.44.1\Device\Include\nrf51_deprecated.h
+.\objects\max30102.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\NordicSemiconductor\nRF_DeviceFamilyPack\8.44.1\Device\Include\compiler_abstraction.h

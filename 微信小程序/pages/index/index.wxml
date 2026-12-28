@@ -1,0 +1,174 @@
+<!--index.wxml-->
+<navigation-bar title="牧联智监" back="{{false}}" color="black" background="#FFF"></navigation-bar>
+<scroll-view class="scrollarea" scroll-y="{{true}}" enhanced="{{true}}" show-scrollbar="{{false}}">
+  <view class="container">
+    <view class="title_bubble">
+      <view class="bubble_text">
+        <text class="text1">智慧养殖，科学监测</text>
+        <text class="text2">实时监控猪只健康状态</text>
+      </view>
+      <navigator class="alarm-btn {{hasAlarm ? 'has-alarm' : ''}}" url="/pages/alarm/alarm" hover-class="none">
+        <text class="alarm-icon">🔔</text>
+        <view class="alarm-badge" wx:if="{{unreadAlarmCount > 0}}">{{unreadAlarmCount > 99 ? '99+' : unreadAlarmCount}}</view>
+      </navigator>
+    </view>
+
+    <view class="info-card stall-card">
+      <view class="card-title">猪舍栏位信息</view>
+      <picker mode="selector" range="{{stallIdList}}" value="{{stallIdIndex}}" bindchange="onStallIdChange">
+        <view class="picker-box">
+          <text class="picker-label">栏位ID:</text>
+          <text class="picker-value">{{pig_stall_id}}</text>
+          <text class="picker-arrow">▼</text>
+        </view>
+      </picker>
+    </view>
+
+    <view class="section-title">栏位统计 <text class="scroll-hint">← 左右滑动 →</text></view>
+    <scroll-view class="scroll-x-container" scroll-x="true">
+      <view class="scroll-x-content">
+        <view class="function-bubble">
+          <view class="icon-text">🐷</view>
+          <view class="data-text">
+            <view class="data-title">生猪数量</view>
+            <view class="data-value">{{pig_num}}</view>
+          </view>
+        </view>
+
+        <view class="function-bubble">
+          <view class="icon-text">✅</view>
+          <view class="data-text">
+            <view class="data-title">正常猪数量</view>
+            <view class="data-value">{{normal_count}}</view>
+          </view>
+        </view>
+
+        <view class="function-bubble">
+          <view class="icon-text">🍽️</view>
+          <view class="data-text">
+            <view class="data-title">采食猪数量</view>
+            <view class="data-value">{{eat_count}}</view>
+          </view>
+        </view>
+
+        <view class="function-bubble">
+          <view class="icon-text">💧</view>
+          <view class="data-text">
+            <view class="data-title">饮水猪数量</view>
+            <view class="data-value">{{drink_count}}</view>
+          </view>
+        </view>
+      </view>
+    </scroll-view>
+
+    <view class="section-title">设备状态</view>
+    <view class="bubble-group-container">
+      <view class="function-bubble">
+        <view class="icon-text">📷</view>
+        <view class="data-text">
+          <view class="data-title">摄像头状态</view>
+          <view class="data-value {{camera_status === '正常' ? 'status-normal' : 'status-error'}}">{{camera_status}}</view>
+        </view>
+      </view>
+
+      <view class="function-bubble">
+        <view class="icon-text">⚠️</view>
+        <view class="data-text">
+          <view class="data-title">攻击性行为</view>
+          <view class="data-value {{aggressive_count === '正常' ? 'status-normal' : 'status-error'}}">{{aggressive_count}}</view>
+        </view>
+      </view>
+    </view>
+
+    <view class="info-card pig-card">
+      <view class="card-title">猪只信息（耳标）</view>
+      <picker mode="selector" range="{{pigIdList}}" value="{{pigIdIndex}}" bindchange="onPigIdChange">
+        <view class="picker-box">
+          <text class="picker-label">猪只ID:</text>
+          <text class="picker-value">{{PigID}}</text>
+          <text class="picker-arrow">▼</text>
+        </view>
+      </picker>
+    </view>
+
+    <view class="health-status-card {{health_status === '正常' ? 'status-normal-bg' : 'status-error-bg'}}">
+      <view class="health-icon">{{health_status === '正常' ? '🏥' : '⚠️'}}</view>
+      <view class="health-info">
+        <view class="health-label">健康状态</view>
+        <view class="health-value {{health_status === '正常' ? 'status-normal' : 'status-error'}}">{{health_status}}</view>
+      </view>
+    </view>
+
+    <view class="section-title">生命体征</view>
+    <view class="bubble-group-container">
+      <view class="function-bubble">
+        <view class="icon-text">🌡️</view>
+        <view class="data-text">
+          <view class="data-title">体温</view>
+          <view class="data-value">{{temp}}°C</view>
+        </view>
+      </view>
+
+      <view class="function-bubble">
+        <view class="icon-text">❤️</view>
+        <view class="data-text">
+          <view class="data-title">心率</view>
+          <view class="data-value">{{heart_rate}} bpm</view>
+        </view>
+      </view>
+
+      <view class="function-bubble">
+        <view class="icon-text">🩸</view>
+        <view class="data-text">
+          <view class="data-title">血氧</view>
+          <view class="data-value">{{blood_oxygen}}%</view>
+        </view>
+      </view>
+    </view>
+
+    <view class="section-title">运动数据 <text class="scroll-hint">← 左右滑动 →</text></view>
+    <scroll-view class="scroll-x-container" scroll-x="true">
+      <view class="scroll-x-content">
+        <view class="function-bubble">
+          <view class="icon-text">📊</view>
+          <view class="data-text">
+            <view class="data-title">加速度均值</view>
+            <view class="data-value">{{acc_avg}}</view>
+          </view>
+        </view>
+
+        <view class="function-bubble">
+          <view class="icon-text">📈</view>
+          <view class="data-text">
+            <view class="data-title">加速度峰值</view>
+            <view class="data-value">{{acc_max}}</view>
+          </view>
+        </view>
+
+        <view class="function-bubble">
+          <view class="icon-text">📉</view>
+          <view class="data-text">
+            <view class="data-title">加速度</view>
+            <view class="data-value">{{acc_total}}</view>
+          </view>
+        </view>
+
+        <view class="function-bubble">
+          <view class="icon-text">📐</view>
+          <view class="data-text">
+            <view class="data-title">加速度方差</view>
+            <view class="data-value">{{acc_var}}</view>
+          </view>
+        </view>
+
+        <view class="function-bubble">
+          <view class="icon-text">🏃</view>
+          <view class="data-text">
+            <view class="data-title">运动标记</view>
+            <view class="data-value">{{sports_mark}}</view>
+          </view>
+        </view>
+      </view>
+    </scroll-view>
+  </view>
+</scroll-view>

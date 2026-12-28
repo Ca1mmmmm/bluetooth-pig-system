@@ -1,0 +1,56 @@
+<!--alarmDetail.wxml-->
+<view class="nav-bar">
+  <view class="status-bar"></view>
+  <view class="nav-content">
+    <navigator class="back-btn" open-type="navigateBack" hover-class="none">
+      <text class="back-icon">←</text>
+      <text class="back-text">返回</text>
+    </navigator>
+    <text class="nav-title">报警详情</text>
+    <view class="nav-placeholder"></view>
+  </view>
+</view>
+
+<scroll-view class="scrollarea" scroll-y="{{true}}" enhanced="{{true}}" show-scrollbar="{{false}}">
+  <view class="container" wx:if="{{alarm}}">
+    <view class="detail-card">
+      <view class="card-header {{alarm.handled ? 'handled' : 'unread'}}">
+        <text class="status-icon">{{alarm.handled ? '✅' : '⚠️'}}</text>
+        <text class="status-text">{{alarm.handled ? '已知晓' : '未读报警'}}</text>
+      </view>
+
+      <view class="info-row">
+        <text class="label">报警类型</text>
+        <text class="value">{{alarm.type}}</text>
+      </view>
+
+      <view class="info-row">
+        <text class="label">猪只ID</text>
+        <text class="value">{{alarm.pigId}}</text>
+      </view>
+
+      <view class="info-row">
+        <text class="label">健康状态</text>
+        <text class="value status">{{alarm.status}}</text>
+      </view>
+
+      <view class="info-row">
+        <text class="label">报警时间</text>
+        <text class="value">{{alarm.time}}</text>
+      </view>
+
+      <view wx:if="{{alarm.handled}}" class="handle-section">
+        <view class="divider"></view>
+        <view class="section-title">知晓记录</view>
+        <view class="info-row">
+          <text class="label">知晓时间</text>
+          <text class="value">{{alarm.handleTime}}</text>
+        </view>
+      </view>
+
+      <view wx:if="{{!alarm.handled}}" class="handle-section">
+        <button class="handle-btn {{loading ? 'disabled' : ''}}" bindtap="handleAlarm" disabled="{{loading}}">{{loading ? '处理中...' : '我已知晓'}}</button>
+      </view>
+    </view>
+  </view>
+</scroll-view>

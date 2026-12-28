@@ -1,0 +1,16 @@
+.\objects\twi_sw_master.o: ..\nRF51SDK1000dc26b5e\components\drivers_nrf\twi_master\deprecated\twi_sw_master.c
+.\objects\twi_sw_master.o: C:\Users\Ca1mmmmm\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\twi_sw_master.o: C:\Users\Ca1mmmmm\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\twi_sw_master.o: ..\nRF51SDK1000dc26b5e\components\drivers_nrf\twi_master\deprecated\twi_master.h
+.\objects\twi_sw_master.o: ..\nRF51SDK1000dc26b5e\components\drivers_nrf\delay\nrf_delay.h
+.\objects\twi_sw_master.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\NordicSemiconductor\nRF_DeviceFamilyPack\8.44.1\Device\Include\nrf.h
+.\objects\twi_sw_master.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\NordicSemiconductor\nRF_DeviceFamilyPack\8.44.1\Device\Include\nrf51.h
+.\objects\twi_sw_master.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0.h
+.\objects\twi_sw_master.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h
+.\objects\twi_sw_master.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h
+.\objects\twi_sw_master.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h
+.\objects\twi_sw_master.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\NordicSemiconductor\nRF_DeviceFamilyPack\8.44.1\Device\Include\system_nrf51.h
+.\objects\twi_sw_master.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\NordicSemiconductor\nRF_DeviceFamilyPack\8.44.1\Device\Include\nrf51_bitfields.h
+.\objects\twi_sw_master.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\NordicSemiconductor\nRF_DeviceFamilyPack\8.44.1\Device\Include\nrf51_deprecated.h
+.\objects\twi_sw_master.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\NordicSemiconductor\nRF_DeviceFamilyPack\8.44.1\Device\Include\compiler_abstraction.h
+.\objects\twi_sw_master.o: ..\nRF51SDK1000dc26b5e\components\drivers_nrf\twi_master\deprecated\config\twi_master_config.h

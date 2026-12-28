@@ -1,0 +1,11 @@
+.\objects\fstorage.o: ..\components\libraries\fstorage\fstorage.c
+.\objects\fstorage.o: ..\nRF51SDK1000dc26b5e\components\libraries\util\sdk_common.h
+.\objects\fstorage.o: C:\Users\Ca1mmmmm\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\fstorage.o: C:\Users\Ca1mmmmm\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\objects\fstorage.o: C:\Users\Ca1mmmmm\AppData\Local\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\objects\fstorage.o: ..\nRF51SDK1000dc26b5e\components\libraries\util\nordic_common.h
+.\objects\fstorage.o: C:\Users\Ca1mmmmm\AppData\Local\Arm\Packs\NordicSemiconductor\nRF_DeviceFamilyPack\8.44.1\Device\Include\compiler_abstraction.h
+.\objects\fstorage.o: ..\nRF51SDK1000dc26b5e\components\libraries\util\sdk_os.h
+.\objects\fstorage.o: ..\nRF51SDK1000dc26b5e\components\libraries\util\sdk_errors.h
+.\objects\fstorage.o: ..\nRF51SDK1000dc26b5e\components\softdevice\s110\headers\nrf_error.h
+.\objects\fstorage.o: ..\nRF51SDK1000dc26b5e\components\libraries\util\app_util.h

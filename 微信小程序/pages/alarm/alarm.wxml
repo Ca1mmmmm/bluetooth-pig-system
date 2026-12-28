@@ -1,0 +1,49 @@
+<!--alarm.wxml-->
+<view class="nav-bar">
+  <view class="status-bar"></view>
+  <view class="nav-content">
+    <navigator class="back-btn" open-type="navigateBack" hover-class="none">
+      <text class="back-icon">←</text>
+      <text class="back-text">返回</text>
+    </navigator>
+    <text class="nav-title">报警中心</text>
+    <view class="nav-placeholder"></view>
+  </view>
+</view>
+
+<scroll-view class="scrollarea" scroll-y="{{true}}" enhanced="{{true}}" show-scrollbar="{{false}}">
+  <view class="container">
+    <view class="tab-bar">
+      <view wx:for="{{tabs}}" wx:key="index" class="tab-item {{currentTab === index ? 'active' : ''}}" data-index="{{index}}" bindtap="switchTab">
+        <text>{{item}}</text>
+        <view class="tab-badge" wx:if="{{index === 0 && unreadAlarms.length > 0}}">{{unreadAlarms.length}}</view>
+      </view>
+    </view>
+
+    <view class="alarm-list" wx:if="{{currentTab === 0}}">
+      <view wx:if="{{unreadAlarms.length === 0}}" class="empty-tip">暂无未读报警</view>
+      <view wx:for="{{unreadAlarms}}" wx:key="id" class="alarm-card unread" data-id="{{item.id}}" bindtap="viewDetail">
+        <view class="alarm-icon">⚠️</view>
+        <view class="alarm-info">
+          <view class="alarm-type">{{item.type}}</view>
+          <view class="alarm-pig">猪只ID: {{item.pigId}}</view>
+          <view class="alarm-time">{{item.time}}</view>
+        </view>
+        <view class="alarm-arrow">></view>
+      </view>
+    </view>
+
+    <view class="alarm-list" wx:if="{{currentTab === 1}}">
+      <view wx:if="{{handledAlarms.length === 0}}" class="empty-tip">暂无已处理报警</view>
+      <view wx:for="{{handledAlarms}}" wx:key="id" class="alarm-card handled" data-id="{{item.id}}" bindtap="viewDetail">
+        <view class="alarm-icon">✅</view>
+        <view class="alarm-info">
+          <view class="alarm-type">{{item.type}}</view>
+          <view class="alarm-pig">猪只ID: {{item.pigId}}</view>
+          <view class="alarm-time">{{item.time}}</view>
+        </view>
+        <view class="alarm-arrow">></view>
+      </view>
+    </view>
+  </view>
+</scroll-view>
